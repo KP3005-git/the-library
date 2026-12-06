@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6eee0">
+  <title>The Library</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./assets/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="./assets/icon-180.png">
+  <link rel="stylesheet" href="./src/styles.css">
+  <script type="module" src="./src/app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="masthead">
+      <img src="./assets/icon-180.png" width="48" height="48" alt="">
+      <span class="wordmark">The Library</span>
+      <time id="today"></time>
+    </header>
+
+    <nav class="tabs" aria-label="Library sections">
+      <a href="#now" aria-current="page">Now</a>
+      <a href="#up-next">Up Next</a>
+      <a href="#shelf">Shelf</a>
+    </nav>
+
+    <main>
+      <section id="now" aria-label="Now">
+        <p id="status" role="status">Opening the catalog…</p>
+        <noscript>Enable JavaScript to open the catalog.</noscript>
+        <article class="book" id="current-book" hidden>
+          <p class="label">Current audiobook</p>
+          <h1 id="book-title"></h1>
+          <p class="byline" id="book-author"></p>
+          <dl class="book-facts">
+            <div><dt>Listening time</dt><dd id="book-duration"></dd></div>
+            <div><dt>Narrator</dt><dd id="book-narrator"></dd></div>
+            <div><dt>Topic</dt><dd id="book-topic"></dd></div>
+            <div><dt>Assigned</dt><dd><time id="book-assigned"></time></dd></div>
+          </dl>
+          <div class="listen-row">
+            <p id="listening"></p>
+            <a class="spotify" id="spotify" target="_blank" rel="noopener noreferrer">Open in Spotify <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <section class="quote-panel" aria-labelledby="quote-heading" id="daily-quote" hidden>
+          <h2 class="label" id="quote-heading">Daily quote</h2>
+          <figure>
+            <blockquote id="quote-text"></blockquote>
+            <figcaption id="quote-credit"></figcaption>
+          </figure>
+        </section>
+
+        <section class="update" aria-labelledby="update-heading" id="latest-update" hidden>
+          <div class="update-header">
+            <h2 class="label" id="update-heading">Latest update</h2>
+            <time id="update-date"></time>
+          </div>
+          <p id="update-text"></p>
+        </section>
+      </section>
+
+      <section class="placeholder" id="up-next" aria-labelledby="up-next-heading" hidden>
+        <h1 id="up-next-heading">Up Next</h1>
+        <p>Coming in a later phase.</p>
+      </section>
+      <section class="placeholder" id="shelf" aria-labelledby="shelf-heading" hidden>
+        <h1 id="shelf-heading">Shelf</h1>
+        <p>Coming in a later phase.</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
