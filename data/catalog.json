@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:43:08.511Z",
+  "generatedAt": "2026-12-06T21:49:08.156Z",
   "sourceSnapshot": "library-migration",
   "currentId": "how-to-win-friends-and-influence-people",
   "books": [
@@ -40,20 +40,8 @@
           "date": "2026-12-04",
           "chapter": "not-started",
           "chapterNote": "not started",
-          "progress": "Assigned as the current book (swapped in for Die With Zero). 11:17 AM ET daily check-in asked whether he had started and which chapter; no chapter reported. Exact check-in text: not recoverable.",
-          "reflection": "none sent (not started)",
-          "apply": [],
-          "quotes": [],
-          "source": "chat"
-        },
-        {
-          "id": "how-to-win-friends-and-influence-people-2026-12-06",
-          "bookId": "how-to-win-friends-and-influence-people",
-          "date": "2026-12-06",
-          "chapter": "not-started",
-          "chapterNote": "not started",
-          "progress": "Check-in asked if he got a start and what chapter he reached. He said he did not read today yet.",
-          "reflection": "Did you get a start on How to Win Friends and Influence People today? If so, what chapter did you reach? I'll send reflections once I know.\n\n Follow-up after he said he had not read: No problem, sir. Whenever you start How to Win Friends, tell me the chapter and I'll send reflections then.",
+          "progress": "Assigned as the current book (swapped in for Die With Zero). 11:18 AM ET check-in: Did you get a start on How to Win Friends and Influence People today? If so, what chapter did you reach? I'll send reflections once I know. He reported at 11:25 AM ET: “Did not read today yet.” Then: No problem, sir. Whenever you start How to Win Friends, tell me the chapter and I'll send reflections then.",
+          "reflection": "none sent (he had not started). The follow-up after that report is in Progress above.",
           "apply": [],
           "quotes": [],
           "source": "chat"
@@ -611,7 +599,7 @@
           "date": "2026-11-16",
           "chapter": "not-started",
           "chapterNote": "not started (assigned; The Mom Test was not yet finished)",
-          "progress": "Atomic Habits assigned as book of the week (Mom Test not yet finished;.",
+          "progress": "Assigned at 6:49 AM ET as the week's book (5h35m, narr. James Clear). The Mom Test was not yet finished. No chapter check-in that day.",
           "reflection": "none sent (assignment only)",
           "apply": [],
           "quotes": [],
@@ -623,8 +611,8 @@
           "date": "2026-11-25",
           "chapter": null,
           "chapterNote": "not reported",
-          "progress": "Post-reset check-in; asked which chapter of Atomic Habits he is on and whether to resume the paused Monday book pick and weekday 11 AM check-ins. No chapter was reported. Exact check-in text: not recoverable.",
-          "reflection": "none recovered (check-in only)",
+          "progress": "5:06 PM ET check-in (post-reset; weekday 11 AM check-ins were still paused): Usage has reset. Your Monday book pick and the weekday 11 AM check-ins are still paused. You finished The Mom Test on Nov 20 and said you'd go on to Atomic Habits. Which chapter are you on? Want the book pick and check-ins turned back on? I also sent the team The Mom Test points, so they can bring them up when they fit. No chapter was reported that day.",
+          "reflection": "none sent (check-in only)",
           "apply": [],
           "quotes": [],
           "source": "chat"
@@ -635,12 +623,15 @@
           "date": "2026-11-30",
           "chapter": "11",
           "chapterNote": "10, then 11 (almost done with chapter 11, 11:31 AM ET)",
-          "progress": "Reported he was on chapter 10, then later the same day almost done with chapter 11 (11:31 AM ET).",
-          "reflection": "not recoverable (no sent reflection text available from accessible sources for this date)",
+          "progress": "He reported at 7:30 AM ET: “I’m on atomic habits currently chapter 10.” Reply: Chapter 10, nice. That's past the halfway point, and it's where the book gets into making good habits attractive. Do you want the Monday book pick and the weekday check-ins turned back on? He said he had already turned the check-ins back on. 11:19 AM ET reflection on chapter 10 is below. At 11:31 AM ET he reported: “Actually almost done with chapter 11.” Then: Nice, you're moving fast. I've logged you as almost through chapter 11. No separate chapter 11 reflection was sent that day (chapters 11–15 were covered on Dec 1).",
+          "reflection": "Ch10 of Atomic Habits, nice. Clear's point there is that a bad habit gets less appealing once you see the craving behind it. Try reframing \"have to\" as \"get to.\" What's one habit that's really serving a deeper need, like relief or connection, and what's a healthier way to meet it?",
           "apply": [
-            "not recoverable"
+            "Try reframing \"have to\" as \"get to.\""
           ],
-          "quotes": [],
+          "quotes": [
+            "have to",
+            "get to."
+          ],
           "source": "chat"
         },
         {
@@ -649,11 +640,10 @@
           "date": "2026-12-01",
           "chapter": "16",
           "chapterNote": "16 (beginning of chapter 16). Reflection covered chapters 11–15.",
-          "progress": "11:18 AM ET check-in asked which chapter he reached (last report: almost done with ch11, Nov 30). He reported he was at the beginning of chapter 16.",
-          "reflection": "Start of chapter 16, sir. That's a serious clip since yesterday. You've come through \"make it easy\" and into \"make it satisfying.\"\n\n A few things to sit with from chapters 11–15:\n - **Motion versus action.** On the side business, are you still planning the next feature, or is there a small step you could actually ship this week?\n - **The Two-Minute Rule.** \"When you start a new habit, it should take less than two minutes to do.\" Where are you waiting to feel ready for a full workout or a long coding block instead of just starting?\n - **Friction.** What's one thing that makes training or deep work slightly too hard to start, and one distraction that's slightly too easy?\n - **The Cardinal Rule.** \"What gets rewarded, gets repeated.\" When the payoff from the gym or building is far off, what quick win do you give yourself for showing up?",
+          "progress": "11:18 AM ET check-in: Morning, Kaelen. How far did you get in Atomic Habits today? Last I have, you were almost done with chapter 11. Give me the chapter and I’ll send reflections and a couple of ways to put it to work this week. He reported at 11:21 AM ET: “I am at the beginning of chapter 16.” Then: Chapter 16, nice pace. I'll log it and send your reflections, then pass the habit tracker app to Forge so planning starts after the reset.",
+          "reflection": "Start of chapter 16, sir. That's a serious clip since yesterday. You've come through \"make it easy\" and into \"make it satisfying.\" A few things to sit with from chapters 11–15: - **Motion versus action.** On the side business, are you still planning the next feature, or is there a small step you could actually ship this week? - **The Two-Minute Rule.** \"When you start a new habit, it should take less than two minutes to do.\" Where are you waiting to feel ready for a full workout or a long coding block instead of just starting? - **Friction.** What's one thing that makes training or deep work slightly too hard to start, and one distraction that's slightly too easy? - **The Cardinal Rule.** \"What gets rewarded, gets repeated.\" When the payoff from the gym or building is far off, what quick win do you give yourself for showing up?",
           "apply": [
-            "Shrink the start of one workout or coding session to two minutes (shoes on, or the project open) and count that as a win even if you stop there.",
-            "Tonight, set up tomorrow ahead of time, with your gym bag packed or the work already on the screen."
+            "Two small moves for this week: shrink the start of one workout or coding session to two minutes (shoes on, or the project open) and count that as a win even if you stop there. And tonight, set up tomorrow ahead of time, with your gym bag packed or the work already on the screen."
           ],
           "quotes": [
             "When you start a new habit, it should take less than two minutes to do.",
@@ -667,11 +657,10 @@
           "date": "2026-12-02",
           "chapter": "20",
           "chapterNote": "20 (middle of chapter 20). Reflection covered chapters 16–20.",
-          "progress": "11:16 AM ET check-in asked which chapter he reached (last report: beginning of ch16, Dec 1). At 11:31 AM ET he reported he was in the middle of chapter 20.",
-          "reflection": "Here's what to sit with from chapters 16 through 20, sir:\n\n - **Never miss twice.** \"Missing once is an accident. Missing twice is the start of a new habit.\" If a workout or coding session slips, what's your plan for the very next one?\n - **The Goldilocks Rule.** You stay motivated when the work sits right at the edge of what you can do. On the side business, is the next step just manageable, or is it so big it's stalling you?\n - **Boredom.** \"The greatest threat to success is not failure but boredom.\" When the gym stops feeling new, will you still show up?\n - **Review.** What's one simple measure you'll check this week, so you can't kid yourself about your training or what you've shipped?",
+          "progress": "11:16 AM ET check-in: Morning, sir. Where did Atomic Habits leave you today? Yesterday you were at the start of chapter 16. If you've finished the book, tell me that too and I'll bring the recap and ask for your rating. He reported at 11:31 AM ET: “Middle of chapter 20.” Then: Middle of chapter 20, sir. You're nearly through the book. I'll log it and send reflections on chapters 16 through 20 shortly.",
+          "reflection": "Here's what to sit with from chapters 16 through 20, sir: - **Never miss twice.** \"Missing once is an accident. Missing twice is the start of a new habit.\" If a workout or coding session slips, what's your plan for the very next one? - **The Goldilocks Rule.** You stay motivated when the work sits right at the edge of what you can do. On the side business, is the next step just manageable, or is it so big it's stalling you? - **Boredom.** \"The greatest threat to success is not failure but boredom.\" When the gym stops feeling new, will you still show up? - **Review.** What's one simple measure you'll check this week, so you can't kid yourself about your training or what you've shipped?",
           "apply": [
-            "Each time you train or do a short build session, mark it on a calendar.",
-            "If you miss a day, don't try to make it up. Just don't miss the next one."
+            "Two small moves for this week: each time you train or do a short build session, mark it on a calendar. And if you miss a day, don't try to make it up. Just don't miss the next one."
           ],
           "quotes": [
             "Missing once is an accident. Missing twice is the start of a new habit.",
@@ -685,14 +674,13 @@
           "date": "2026-12-03",
           "chapter": "finished",
           "chapterNote": "finished. Recap covered the whole book.",
-          "progress": "11:19 AM ET check-in asked which chapter he reached (last report: middle of ch20, Dec 2). Exact check-in text: not recoverable. He confirmed he had finished. He later rated it 7.5/10.",
-          "reflection": "Atomic Habits, done and rated 7.5. The short version:\n\n - You fall to the level of your systems, not your goals. Small habits compound.\n - Every action is a vote for the person you want to become.\n - Make the good habit obvious, attractive, easy, and satisfying. Start so small you can't skip it, and never miss twice.\n - Stay at the edge of your ability, and keep going when it gets boring.\n - Don't get stuck on one version of yourself. Review often and update as you grow.",
+          "progress": "Check-in sent before his 11:20 AM ET reply (recovered from a compacted turn summary of the SendToUser, not the tool call itself): Morning, sir. How far did you get in Atomic Habits today? Last I had you in the middle of chapter 20, which is the final chapter. Did you finish it? He reported at 11:20 AM ET: “Yes I did.” Then: Congrats on finishing Atomic Habits, sir. While I put the recap together, give it a rating from 1 to 10. He rated it 7.5/10 (“Solid 7.5”). Then: Got it, a solid 7.5. I'll log it with the recap. Next up is **Die With Zero** by Bill Perkins, 5 hr 11 min on Spotify, so we switch to personal finance.",
+          "reflection": "Atomic Habits, done and rated 7.5. The short version: - You fall to the level of your systems, not your goals. Small habits compound. - Every action is a vote for the person you want to become. - Make the good habit obvious, attractive, easy, and satisfying. Start so small you can't skip it, and never miss twice. - Stay at the edge of your ability, and keep going when it gets boring. - Don't get stuck on one version of yourself. Review often and update as you grow.",
           "apply": [
-            "Mark each gym session, and if you miss one, just don't miss the next.",
-            "On the side business, ship one manageable next step this week instead of waiting for a perfect plan."
+            "Two ways to put it to work: mark each gym session, and if you miss one, just don't miss the next. On the side business, ship one manageable next step this week instead of waiting for a perfect plan."
           ],
           "quotes": [
-            "none (the recap as sent did not use quotation marks)"
+            "none in the sent message"
           ],
           "source": "chat"
         }
@@ -841,13 +829,18 @@
           "bookId": "the-mom-test",
           "date": "2026-11-09",
           "chapter": "2",
-          "chapterNote": "2 (almost done)",
-          "progress": "Assigned as book of the week. Almost done with chapter 2.",
-          "reflection": "not recoverable (weekday check-in likely sent; exact message text not available from accessible sources)",
+          "chapterNote": "2 (almost done). Reflection covered chapters 1–2.",
+          "progress": "Assigned at 6:46 AM ET as the week's book (3h50m, narr. Rob Fitzpatrick). 11:16 AM ET check-in: Quick check-in on *The Mom Test*: what chapter did you get to today? Once you tell me, I'll send a few things to think about from what you heard. He reported at 2:45 PM ET: “Almost done with chapter 2.”",
+          "reflection": "Logged: almost through chapter 2 of *The Mom Test*. Those first two chapters are the core of the book, so here's what to chew on. Fitzpatrick's point in chapter 1 is that the problem isn't asking your mom. It's asking anyone what they think of your idea. They'll be polite. The fix is to talk about their life instead, ask what actually happened last time (not what they would do someday), and listen more than you talk. Chapter 2 names the three kinds of bad data that sneak in anyway: compliments, fluff (generics, hypotheticals, and future tense like \"I would\" or \"I usually\"), and ideas or feature requests. The fluff to watch for most is someone saying they'd definitely buy or use whatever you described. A few things to sit with: - Think of the last time you floated a side-project or AI-tool idea and asked, \"What do you think?\" Did you walk away with facts about their life, or just encouragement? - If you're going to build something with your software skills and AI, who have you talked to who already tried to solve that problem? What did they try, and if they never looked for a fix, Fitzpatrick's warning is they probably won't look for yours either. - When someone says they love an idea or would definitely use it, can you picture yourself ignoring the compliment and asking when the problem last showed up, how they handled it, and what else they tried? - The next time a coworker, a potential user, or even you yourself says \"you should add this feature,\" try digging into why they want it and how they cope without it, instead of adding it to a build list. Tell me when you get further and I'll keep the prompts lined up with the next chapters.",
           "apply": [
-            "not recoverable"
+            "none in the sent message"
           ],
-          "quotes": [],
+          "quotes": [
+            "I would",
+            "I usually",
+            "What do you think?",
+            "you should add this feature"
+          ],
           "source": "chat"
         },
         {
@@ -855,13 +848,15 @@
           "bookId": "the-mom-test",
           "date": "2026-11-10",
           "chapter": "6",
-          "chapterNote": "6",
-          "progress": "Read to chapter 6.",
-          "reflection": "not recoverable",
+          "chapterNote": "6. Reflection covered chapters 3–6.",
+          "progress": "11:19 AM ET check-in: Morning, sir. How far did you get in *The Mom Test* today? Tell me the chapter and I'll send a few things to think about from it. And whenever you have a second, I'd still like your 1-10 ratings for *Co-Intelligence* and *The E-Myth Revisited*. He reported at 11:40 AM ET: “Read to chapter 6.” Then: Nice jump, you got through four chapters in a day. I'm logging chapter 6 and checking what chapters 3 through 6 cover so the reflections match what you heard.",
+          "reflection": "Logged chapter 6. Chapters 3 through 6 cover: - **Chapter 3, asking important questions.** Every conversation should include a question that could kill the business you're picturing. Start broad and narrow down only once you see a strong signal. Know the two risks: product risk (can I build it, will they keep using it) and market risk (do they want it, will they pay, are there enough of them). - **Chapter 4, keeping it casual.** A quick, relaxed chat teaches you more than a formal meeting. If it feels like they're doing you a favor, it's too formal. - **Chapter 5, commitment and advancement.** No meeting just \"went well.\" You either leave with a compliment or a stall, or you leave with a commitment to a next step. That commitment costs them something: time, reputation (an intro to their boss or a peer), or money (a pre-order or deposit). - **Chapter 6, finding conversations.** Use cold outreach to start, then warm intros, events, teaching, and blogging so people come to you. Frame the ask as vision, framing, weakness, pedestal, ask. Go looking for advisors, not customers, and keep talking until you stop hearing anything new. Some things to think about: - Pick one AI tool you could build. What single question, asked to the right person, could prove it's a bad idea? Is your bigger risk building it or getting anyone to want it? - Chapter 6 lists blogging and teaching as ways to bring conversations to you. Your content-creator goal fits that: every video or post can double as a way to find the people you want to learn from. What would a first post aimed at them look like? - Think back on your last few work or side-project meetings that \"went well.\" Did any end with a real commitment, like a scheduled next meeting, an intro, or a trial? Which ones were really just compliments? - Try the five-part ask on someone at WaterFurnace or a fellow engineer whose pain points you'd like to understand. Lead with the problem you're exploring, admit what you don't know, and say why they in particular can help. Next up is chapter 7, on choosing a specific customer segment you can actually find.",
           "apply": [
-            "not recoverable"
+            "none in the sent message"
           ],
-          "quotes": [],
+          "quotes": [
+            "none in the sent message"
+          ],
           "source": "chat"
         },
         {
@@ -870,11 +865,45 @@
           "date": "2026-11-11",
           "chapter": "7",
           "chapterNote": "7 (7 minutes left)",
-          "progress": "7 minutes left in chapter 7 of The Mom Test;.",
-          "reflection": "not recoverable",
-          "apply": [
-            "not recoverable"
-          ],
+          "progress": "11:23 AM ET check-in: Morning, sir. How far did you get in *The Mom Test* today? Chapter 7 is about picking a customer group specific enough that you know where to find them. Tell me where you ended up and I'll send a few prompts. He reported at 5:34 PM ET: “I have 7 mins left in chapter 7. I didn't know i had that.” no chapter reflection was sent.",
+          "reflection": "none sent (no chapter reflection that day)",
+          "apply": [],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-mom-test-2026-11-12",
+          "bookId": "the-mom-test",
+          "date": "2026-11-12",
+          "chapter": "7",
+          "chapterNote": "7 (7 minutes left; listening paused)",
+          "progress": "11:23 AM ET check-in: Quick check-in, sir. so I'm guessing *The Mom Test* is paused. If you finished it another way, like through Libby or Hoopla, tell me where you stopped and I'll send reflections. Otherwise I can pause these 11 AM check-ins. Want me to?",
+          "reflection": "none sent (check-in only)",
+          "apply": [],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-mom-test-2026-11-13",
+          "bookId": "the-mom-test",
+          "date": "2026-11-13",
+          "chapter": "7",
+          "chapterNote": "7 (7 minutes left; check-ins paused at his request until Nov 19)",
+          "progress": "He said “Let’s go ahead and pause.” Then: I've paused the 11 AM check-ins. They'll start again on their own Thursday, Nov 19 at 11 AM ET, and I'll send you a heads-up. Monday's book pick will still come, but it'll just be a heads-up about *Atomic Habits*, not a \"start now.\"",
+          "reflection": "none sent",
+          "apply": [],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-mom-test-2026-11-19",
+          "bookId": "the-mom-test",
+          "date": "2026-11-19",
+          "chapter": "8",
+          "chapterNote": "7 (7 minutes left, plus chapter 8 still to go)",
+          "progress": "11:07 AM ET check-in: the weekday 11 AM check-ins are on again. Finish The Mom Test first (about 7 minutes of chapter 7, then chapter 8), then start Atomic Habits. Which chapter are you on?",
+          "reflection": "none sent (check-in only; asked him to finish The Mom Test first)",
+          "apply": [],
           "quotes": [],
           "source": "chat"
         },
@@ -883,13 +912,16 @@
           "bookId": "the-mom-test",
           "date": "2026-11-20",
           "chapter": "finished",
-          "chapterNote": "finished (had ch7 end + ch8 left when he returned to it)",
-          "progress": "Back to listening to The Mom Test (no chapter reported; ch7 end + ch8 left). Finished The Mom Test the same day. Rating pending.",
-          "reflection": "not recoverable (reading log records that a recap was sent Nov 20; exact message text not available from accessible sources)",
+          "chapterNote": "finished (had the last 7 minutes of chapter 7, then chapter 8, when he returned). Recap covered the whole book.",
+          "progress": "At 6:55 AM ET he said “Going back to listening to the mom test.” Reply: Nice, sir. You've got the last 7 minutes of chapter 7, then chapter 8, which is about running the whole process, so you're nearly done. Tell me when you finish and I'll send a quick recap before you start Atomic Habits. 11:21 AM ET check-in: Quick check-in, sir: you're back in The Mom Test. What chapter did you get to? I'll send reflection prompts from there. He reported at 11:23 AM ET: “Finished it.” Quick 1–10 rating? Atomic Habits is next on Spotify whenever you're ready.",
+          "reflection": "Nice work, sir, that's The Mom Test done. Here are the key takeaways: - Ask people about their lives and what they actually did in the past, not what they think of your idea. - Compliments, fluff, and hypotheticals are bad data. Commitment counts as real data, whether it's their time, their reputation, or their money. - Pick a narrow customer segment, a specific who in a specific where, and run every conversation as a process: prep, take notes, review afterward.",
           "apply": [
-            "not recoverable"
+            "Two ways to use it: before you build any side project, have three of these conversations with your target users first. And at work, ask \"walk me through the last time that broke\" instead of \"would this feature help?\""
           ],
-          "quotes": [],
+          "quotes": [
+            "walk me through the last time that broke",
+            "would this feature help?"
+          ],
           "source": "chat"
         }
       ]
@@ -954,13 +986,15 @@
           "bookId": "co-intelligence",
           "date": "2026-11-02",
           "chapter": "2",
-          "chapterNote": "2 (3 minutes left in chapter 2)",
-          "progress": "Assigned as book of the week. 3 minutes left in chapter 2.",
-          "reflection": "not recoverable (weekday check-in likely sent; exact message text not available from accessible sources)",
+          "chapterNote": "2 (3 minutes left in chapter 2). Reflection covered chapters 1–2.",
+          "progress": "Assigned at 6:47 AM ET as the week's book (4h38m, narr. Ethan Mollick). 11:16 AM ET check-in: Check-in: did you start Co-Intelligence today? If you did, tell me which chapter you reached and I'll send a few things to think about. He reported at 11:19 AM ET: “3 minutes left in chapter 2.” Then: Nearly done with chapter 2 already, strong start. I'll log it and check what chapters 1 and 2 cover before I send your reflections.",
+          "reflection": "Logged: 3 minutes left in chapter 2. These first two chapters are Mollick's background on what these \"alien minds\" are and how to keep them pointed the right way. Some things to think about: 1. **Prediction, not understanding.** Chapter 1 explains that large language models generate text by predicting the next word, or token, from huge amounts of training data. They can seem human without understanding anything or being sentient. When one of your bots sounds confident, how do you actually check it? Is there a habit you'd want to build into your team so you catch the convincing wrong answer? 2. **Small prompt changes, big output changes.** Mollick shows that rewording a prompt slightly can change the answer a lot. That's the E-Myth idea again: the script is the system. Which of your bots' instructions have you never rewritten since day one, and would one sharper sentence improve it? 3. **Alignment at your own scale.** Chapter 2 uses Bostrom's paperclip thought experiment: an AI chasing one narrow goal can cause harm because it doesn't share human values. You don't need superintelligence to run into a small version of this. Do any of your routines optimize for one thing, like activity or alerts, at the expense of what you really want, like fewer interruptions? 4. **Guardrails as a product feature.** He covers how human feedback training and guardrails shape AI behavior, and how people get around them. If you built an AI tool for a small business or a plant floor like WaterFurnace's, what guardrails would make a cautious owner trust it? That trust could be your selling point. Chapter 3 is where he moves from theory to his four rules for working with AI.",
           "apply": [
-            "not recoverable"
+            "none in the sent message"
           ],
-          "quotes": [],
+          "quotes": [
+            "alien minds"
+          ],
           "source": "chat"
         },
         {
@@ -968,13 +1002,15 @@
           "bookId": "co-intelligence",
           "date": "2026-11-05",
           "chapter": "7",
-          "chapterNote": "7 (just about done)",
-          "progress": "Just about done with chapter 7.",
-          "reflection": "not recoverable",
+          "chapterNote": "7 (just about done). Reflection covered chapters 3–7.",
+          "progress": "11:06 AM ET check-in: Check-ins are back on now that usage has reset, sir. The last thing you logged was 3 minutes left in chapter 2 of Co-Intelligence on Monday. To finish by Friday, you'd want to be through chapter 5 (AI as a Creative) or into chapter 6 (AI as a Coworker) by the end of today. That's about half of what was left after chapter 2. What chapter are you on now? He reported at 12:53 PM ET: “Just about done with chapter 7.” The reflection SendToUser in the export has no timestamp of its own; it followed this same-day report.",
+          "reflection": "You're ahead of the Friday plan. Chapters 8 and 9 should wrap it tomorrow. A few things worth sitting with from chapters 3–7: 1. **Invite AI to the table, then stay in the loop.** Mollick’s first two rules are experiment constantly, and never hand over judgment. Where in your WaterFurnace work or your bot staff do you still skip the invite, or skip the check? 2. **Centaur vs cyborg.** Centaurs split tasks by strength; cyborgs blend AI into the same task. For building an AI-powered content or software business, which mode are you actually running with your department bots right now? 3. **Hallucination as a creative asset.** The same prediction habit that invents fake citations also recombines ideas fast. Next content or product brainstorm: have AI dump 20 weird angles, then you pick and deepen the ones that only you would ship. 4. **Tutor, not answer machine.** Chapter 7’s point is personalized feedback beats finished homework. Same move for the gym or a new skill: ask AI to quiz you, mark the miss, and assign the next drill, instead of generating the finished plan. Whenever you’ve got it: where would you put *The E-Myth Revisited* on a 1–10?",
           "apply": [
-            "not recoverable"
+            "none in the sent message"
           ],
-          "quotes": [],
+          "quotes": [
+            "none in the sent message"
+          ],
           "source": "chat"
         },
         {
@@ -982,13 +1018,15 @@
           "bookId": "co-intelligence",
           "date": "2026-11-06",
           "chapter": "finished",
-          "chapterNote": "finished",
-          "progress": "Finished Co-Intelligence. Rating pending.",
-          "reflection": "not recoverable (reading log records that a recap was sent Nov 6; exact message text not available from accessible sources)",
+          "chapterNote": "finished. Recap covered the whole book.",
+          "progress": "11:19 AM ET check-in: What chapter did you get to in Co-Intelligence today? Yesterday you were almost through chapter 7, so 8 and 9 should close it out if you kept the same pace. He reported: “I finished it.” Then: Nice work finishing Co-Intelligence. I'll log it and send a short recap with takeaways you can use. How would you rate it, 1 to 10? If you've also got a number for *The E-Myth Revisited*, I'll log that too. *The Mom Test* is queued for Monday.",
+          "reflection": "You closed *Co-Intelligence* in four weekdays. The through-line is partnership, not replacement: treat AI as a capable but uneven collaborator, keep your judgment in the loop, and assume whatever you're using today will look primitive soon. Mollick's operating system is four rules: always invite AI in, stay the human who checks the work, give it a clear role instead of a vague \"help me,\" and keep experimenting because the jagged frontier keeps moving. What it fails at this month may be easy next month, and the reverse. Centaurs split work by strength; cyborgs blend AI into the same task. Hallucinations are the same engine that recombines ideas fast, which is useful if you pick and verify, and a problem if you let the machine replace the thinking. Look at tasks and systems, not just job titles: almost every knowledge job overlaps with AI, but whole categories vanishing soon is unlikely. The tutor chapter argues for process over product. The coach chapter should stick with you: expertise still needs foundational knowledge, deliberate practice, and feedback, and AI can supply coaching at scale while traditional apprenticeship gets harder. He closes with four futures, from \"this is as good as it gets\" to machines pulling ahead, and the reminder that AI reflects us.",
           "apply": [
-            "not recoverable"
+            "Two ways to use it: pick one task you already know well (a WaterFurnace workflow, a piece of content, a bot's job) and become the person who knows, better than anyone around you, how to do that task with AI. Map where your staff is strong versus where it fails, and keep yourself in the loop on anything that ships. For the gym or any new skill, use AI as a coach, not a plan generator: have it quiz you, mark the miss, and assign the next drill. You do the reps."
           ],
-          "quotes": [],
+          "quotes": [
+            "this is as good as it gets"
+          ],
           "source": "chat"
         }
       ]
@@ -1110,12 +1148,14 @@
           "date": "2026-10-19",
           "chapter": "3",
           "chapterNote": "3 (beginning of chapter 3)",
-          "progress": "Started the book (logged 6:58 AM ET). Beginning of chapter 3.",
-          "reflection": "not recoverable (weekday check-in likely sent; exact message text not available from accessible sources)",
+          "progress": "Assigned at 6:54 AM ET. He said “Starting it now” at 6:58 AM ET. 11:27 AM ET check-in: Morning check-in. How's *The E-Myth Revisited* going so far? What chapter did you get to today? Once you tell me, I'll give you a few things to chew on from what you actually heard. He reported at 11:32 AM ET: “Read to the beginning of chapter 3.” Then: Got it. Pulling reflections for the opening through the start of chapter 3.",
+          "reflection": "You're through the fatal assumption and the three personalities, and into Infancy. A few things to sit with: 1. Gerber's fatal assumption is that knowing the technical work means you know how to run a business that does that work. Where in your own skill stack (the code, the dashboards, the automation) do you catch yourself making that same leap? 2. He says most owners run about 10 percent Entrepreneur, 20 percent Manager, and 70 percent Technician. Looking at how you use your bots, which of those three is still doing too much of the work yourself? 3. Infancy is when the owner *is* the business. If one of your side projects disappeared tomorrow because you got busy at WaterFurnace, what would that tell you about how far you've left Infancy? 4. Same lens on the gym: are you the Technician grinding workouts, or have you already built a Manager system (plan, tracking, TITAN) that keeps running when motivation dips? Drop tomorrow's chapter when you hit it, and I'll keep the reflections locked to what you've actually heard. Follow-up after he asked, “What’s your take on the skinny and fat person story”: It's one of Gerber's better teaching tricks. The Fat Guy and the Skinny Guy aren't about willpower. They're about two different \"I\"s inside you, each with its own agenda, and neither willing to take orders from the other. Dieting fails when you pretend you're one person making a choice, when you're really two people at war. Same war in the book: Entrepreneur, Manager, and Technician. The Technician wants to just *do the work*. The Entrepreneur wants to invent a new future. The Manager wants everything locked down. Ask any one of them to defer and you get a fight, not a plan. For you, I'd watch where that shows up day to day. Technician-you wants to write the code. Entrepreneur-you wants the content-creator life and the businesses. Manager-you is the org chart of bots. When those three aren't named, the loudest one usually wins by default, and for most technical people that's the Technician. Naming them is half the point of the story.",
           "apply": [
-            "not recoverable"
+            "none in the sent message"
           ],
-          "quotes": [],
+          "quotes": [
+            "none in the sent message"
+          ],
           "source": "chat"
         },
         {
@@ -1123,13 +1163,15 @@
           "bookId": "the-e-myth-revisited",
           "date": "2026-10-20",
           "chapter": "4",
-          "chapterNote": "4 (nearly done)",
-          "progress": "Nearly done with chapter 4.",
-          "reflection": "not recoverable",
+          "chapterNote": "4 (almost done)",
+          "progress": "11:05 AM ET check-in: Morning check-in on *The E-Myth Revisited*. Yesterday you were at the start of chapter 3, the Infancy stage. Which chapter did you get to today? Tell me and I'll send a few fresh reflections on what you heard. He reported at 11:51 AM ET: “Almost done with chapter 4.” Then: Nice pace. I'm pulling reflections for chapters 3 and 4 now.",
+          "reflection": "You're deep in Adolescence now. Harry the bookkeeper shows up and the owner hands him the books and runs. A few to chew on: 1. **Delegation vs. abdication.** Gerber's line is that the owner hands the books to Harry \"and runs.\" Think about your bots. When you hand one a job, do you give it clear standards and check the output, or do you just enjoy the relief of not doing it? Which of your departments is closest to a Harry situation right now? 2. **Hiring the wrong kind of help.** The overloaded Technician goes out and gets more technical help, usually for the work they don't like doing. If you started a software or automation business tomorrow, what's the first thing you'd hand off? Would that actually free up your Entrepreneur, or just add another Technician? 3. **The comfort zone.** A Technician's limit is whatever they can personally do or control. Where is that ceiling for you right now, in your side projects or at WaterFurnace? What would you need to systemize to grow past it? 4. **For AI specifically:** AI is basically an endless supply of Harrys, very capable at the technical work and happy to start Monday morning. What would it look like to *delegate* to AI the way Gerber means it, with a defined standard and a way to check the work, instead of abdicating to it? Enjoy the rest of chapter 4. Chapter 5 gets into Maturity and the Entrepreneurial Perspective, which is where the book really starts to pay off.",
           "apply": [
-            "not recoverable"
+            "none in the sent message"
           ],
-          "quotes": [],
+          "quotes": [
+            "none in the sent message"
+          ],
           "source": "chat"
         },
         {
@@ -1137,13 +1179,15 @@
           "bookId": "the-e-myth-revisited",
           "date": "2026-10-21",
           "chapter": "7",
-          "chapterNote": "7 (5 minutes into chapter 7)",
-          "progress": "5 minutes into chapter 7.",
-          "reflection": "not recoverable",
+          "chapterNote": "7 (5 minutes into chapter 7). Reflection covered chapters 5–7 (start of 7).",
+          "progress": "11:07 AM ET check-in: Quick check-in on *The E-Myth Revisited*. Yesterday you were almost through chapter 4 with Harry and management by abdication. Where did you land today? He reported at 11:08 AM ET: “5 minutes into chapter 7.” Then: You've been busy. I'm pulling reflections for chapters 5 and 6 plus the start of 7.",
+          "reflection": "Big jump. One quick correction from yesterday first: Maturity was chapter 6, not 5. Chapter 5 was the comfort-zone crunch. So here's what to sit with from chapters 5 and 6 and the start of 7: 1. **Three exits from Adolescence.** When the business pushes past what the owner can handle, Gerber says it either shrinks back to Infancy, goes for broke, or the owner hangs on and gets real help. Think of a time a project outgrew you, at work or on the side. Which of the three did you pick, and would you pick it again? 2. **Tom Watson's picture.** Watson said IBM had to look and act like a great company long before it was one. Picture the business you want running five years from now, whether that's software, automation, or the content-creator path. What's one thing it would do on day one that you aren't doing yet? 3. **Integrated vs. fragmented.** Gerber's Technician sees a pile of separate tasks, while the Entrepreneur sees one connected system. Look at your setup: the bots, the gym plan, the side projects. Is it one system with a clear purpose, or a bunch of departments that each work fine but don't add up to anything? 4. **The business is the product.** Chapter 7 opens with Ray Kroc realizing McDonald's real product was the system, not the burger. If your skills became a business, what's the repeatable system you'd be selling, as opposed to just your hours writing C#? Chapter 7 is where the book turns from diagnosis to blueprint, so this is a good stretch to slow down on.",
           "apply": [
-            "not recoverable"
+            "none in the sent message"
           ],
-          "quotes": [],
+          "quotes": [
+            "none in the sent message"
+          ],
           "source": "chat"
         },
         {
@@ -1151,13 +1195,15 @@
           "bookId": "the-e-myth-revisited",
           "date": "2026-10-22",
           "chapter": "9",
-          "chapterNote": "9 (a little into chapter 9)",
-          "progress": "A little into chapter 9.",
-          "reflection": "not recoverable",
+          "chapterNote": "9 (a little into chapter 9). Reflection covered the rest of chapter 7, chapter 8, and the opening of chapter 9.",
+          "progress": "11:09 AM ET check-in: Morning check-in, sir. Last I have you about five minutes into chapter 7 of The E-Myth Revisited. How far did you get today? Tell me the chapter and I'll send a few things to think about from it. He reported at 12:10 PM ET: “Read up to a little bit of chapter 9.” Then: Nice, you're past the halfway point. I'm checking what chapter 9 opens with before I send your reflections.",
+          "reflection": "Logged: a little into chapter 9. Here's what to think about from the rest of chapter 7, chapter 8, and the opening of chapter 9 (\"Working On Your Business, Not In It\"): 1. **Systems run the business, people run the systems.** That's the main idea of chapter 8. Pick one thing you do over and over, like a report or a deploy at WaterFurnace, or your pre-workout routine. Could someone else (or a bot) get the same result with only a written checklist? If not, what's missing from the checklist? 2. **Built for ordinary skill, not stars.** Gerber's franchise prototype is designed so it doesn't depend on brilliant people. That should feel familiar from industrial automation, where you design the line so any trained operator gets the same result. Where in your own plans are you still the one star the whole thing depends on? 3. **Your business should serve your life.** Chapter 9 opens by saying the business isn't your life, and its job is to give you more of the life you want. Before you build anything with your skills and AI, write one sentence about what that life looks like. Where does the content-creator dream fit in, and how much of your week should the business take? 4. **Working on it versus in it, for the gym.** Doing the sets is working in it. Tracking lifts, planning blocks, and reviewing what stalled is working on it. Which side have you been neglecting lately? Heads up: chapter 10 brings Gerber's three-part loop of innovating, measuring, and standardizing. That should land well with an engineer.",
           "apply": [
-            "not recoverable"
+            "none in the sent message"
           ],
-          "quotes": [],
+          "quotes": [
+            "Working On Your Business, Not In It"
+          ],
           "source": "chat"
         },
         {
@@ -1165,12 +1211,26 @@
           "bookId": "the-e-myth-revisited",
           "date": "2026-10-23",
           "chapter": "10",
-          "chapterNote": "10 (beginning of chapter 10)",
-          "progress": "Beginning of chapter 10.",
-          "reflection": "not recoverable",
+          "chapterNote": "10 (beginning of chapter 10). Reflection covered the rest of chapter 9 and the opening of chapter 10.",
+          "progress": "11:10 AM ET check-in: Morning, Kaelen. Where'd you get to in The E-Myth Revisited today? Last I have you a little into chapter 9. Tell me the chapter and I'll send a few things to think about from it. He reported at 11:20 AM ET: “I am at the beginning of chapter 10.” Then: Beginning of chapter 10, got it. Logging that and pulling reflections on the rest of 9 plus how Gerber opens the Business Development Process.",
+          "reflection": "Logged. Chapter 10 is where Gerber names the continuous loop that builds the prototype: Innovation, Quantification, and Orchestration. Sit with these: 1. **Innovation is doing, not dreaming.** He separates creativity (new ideas) from innovation (new ways of *doing* the work that the customer feels). For a bot, a dashboard, or a side project you're building, what's one small change in *how* it works that would make the result more predictable for whoever uses it? 2. **If you don't measure it, you don't know if it worked.** Quantification means tracking the numbers that show whether an innovation helped. Pick one number you already have (or could grab easily) for either a work system or the gym. What would \"better\" look like in that number over the next two weeks? 3. **Orchestration kills freestyle at the operating level.** Gerber's line is that if you haven't orchestrated it, you don't own it. Discretion is the enemy of consistency. Where are you still winging a process that should be the same every time, and what's the written version of it that would let a bot or a junior you take over? 4. **Chapter 9's Primary Aim setup.** Before the seven-step program starts in earnest, he wants the life you want, not just the business you want. One concrete question: if your software-and-AI business ran without you on Friday afternoons, what would you actually *do* with that time? You're into the blueprint half of the book now. Chapters 11 onward unpack the seven steps.",
           "apply": [
-            "not recoverable"
+            "none in the sent message"
           ],
+          "quotes": [
+            "none in the sent message"
+          ],
+          "source": "chat"
+        },
+        {
+          "id": "the-e-myth-revisited-2026-10-24",
+          "bookId": "the-e-myth-revisited",
+          "date": "2026-10-24",
+          "chapter": "no new listening (weekends off)",
+          "chapterNote": "no new listening (weekends off)",
+          "progress": "11:08 AM ET check-in: Morning, Kaelen. Did you get some E-Myth in today? Last I have you at the start of chapter 10. What chapter did you reach? He reported at 11:09 AM ET: “I am not listening to an audio book on the weekends.” Then: Got it, weekends off. I'm moving the 11 AM check-in to weekdays only. Follow-up: Done, sir. Your reading check-in now comes around 11 AM Eastern on weekdays only, so the weekend is yours. The next one is Monday. I'll pick up from the start of chapter 10 then.",
+          "reflection": "none sent (he was not listening on weekends; weekday-only check-ins set from here)",
+          "apply": [],
           "quotes": [],
           "source": "chat"
         },
@@ -1179,13 +1239,15 @@
           "bookId": "the-e-myth-revisited",
           "date": "2026-10-26",
           "chapter": "13",
-          "chapterNote": "13 (beginning of chapter 13)",
-          "progress": "Beginning of chapter 13.",
-          "reflection": "not recoverable",
+          "chapterNote": "13 (beginning of chapter 13). Reflection covered chapters 10–12.",
+          "progress": "11:24 AM ET check-in: Quick reading check-in, sir. Last I had you starting chapter 10 of The E-Myth Revisited. What chapter did you get to today? He reported at 12:23 PM ET: “In at the beginning of 13 now.” Then: Three chapters in one go. Logging it now, then I'll send reflections on chapters 10 through 12.",
+          "reflection": "Logged at the start of chapter 13. Chapters 10 through 12 are where Gerber turns the theory into a plan. Some things to think about: 1. **The loop never stops.** Chapter 10 ends on the point that improving, measuring, and standardizing is something you keep doing, not a project you finish. Your bot team is a good test of that. Is anything set up to regularly ask \"is this still working?\", or do changes only happen when something breaks? 2. **The prototype for 5,000.** Chapter 11 asks you to picture your business as the model for thousands of identical copies, then get it ready for a buyer who wants it to run without you. Take one idea you could build with C# and automation skills. If you had to hand it to a stranger with nothing but documentation, which part would fall apart first? 3. **The seven steps, in order.** Gerber's program goes Primary Aim, Strategic Objective, Organizational, Management, People, Marketing, then Systems Strategy. Notice that systems come last and your life comes first. As an engineer, which step are you most tempted to skip ahead to? 4. **Work on your life, not just in it.** Chapter 12's questions are big ones: what you value most, what you want your life to look and feel like, and who you want to be. Try answering them for one area you care about, like the gym, your career, or the content-creator path. Then check whether this week's calendar actually lines up with that answer. Chapter 13 is the Strategic Objective, where the business becomes the vehicle for that Primary Aim.",
           "apply": [
-            "not recoverable"
+            "none in the sent message"
           ],
-          "quotes": [],
+          "quotes": [
+            "is this still working?"
+          ],
           "source": "chat"
         },
         {
@@ -1193,13 +1255,15 @@
           "bookId": "the-e-myth-revisited",
           "date": "2026-10-27",
           "chapter": "14",
-          "chapterNote": "14 (almost done)",
-          "progress": "Almost done with chapter 14.",
-          "reflection": "not recoverable",
+          "chapterNote": "14 (almost done). Reflection covered chapters 13–14.",
+          "progress": "11:27 AM ET check-in: Morning, Kaelen. How far did you get in The E-Myth Revisited today? Last I had you at the start of chapter 13, the Strategic Objective. Tell me where you landed and I'll send a few things to think about. He reported at 12:45 PM ET: “Almost done with chapter 14.” Then: Nearly through chapter 14, nice pace. Logging it and checking those two chapters before I send reflections.",
+          "reflection": "Logged: almost done with chapter 14. These two chapters line up almost exactly with how you already run things. Some things to think about: 1. **The business is a means, not an end.** Chapter 13 defines the Strategic Objective as what the business has to do for you to reach your Primary Aim. Gerber is clear that it's a list of standards, not a business plan. His first standard is money: how much does the life you want actually take? Have you ever put a real number on \"free,\" or is it still a feeling? 2. **People buy feelings, not commodities.** His second standard is an opportunity worth pursuing, and it comes with two questions: what business are you really in, and who is your customer? Take the content-creator idea. What feeling would a viewer get from your tech and AI reviews that they can't get from the hundred other channels? 3. **Organize around functions, not personalities.** Chapter 14 warns that building around people instead of accountabilities leads to chaos. Your bot team is already an org chart. Does every bot have a clear result it's accountable for, or do a few overlap and blur together? 4. **Position contracts.** Gerber swaps job descriptions for contracts that spell out the result, the work, and the standards each result is judged against. Try writing one for your own role in the gym, with yourself as the employee: the result, the work you're accountable for, and the standard. Would you sign it as written? The next stretch covers Management Strategy and then People Strategy.",
           "apply": [
-            "not recoverable"
+            "none in the sent message"
           ],
-          "quotes": [],
+          "quotes": [
+            "none in the sent message"
+          ],
           "source": "chat"
         },
         {
@@ -1207,13 +1271,15 @@
           "bookId": "the-e-myth-revisited",
           "date": "2026-10-28",
           "chapter": "17",
-          "chapterNote": "17 (just started)",
-          "progress": "Just started chapter 17.",
-          "reflection": "not recoverable",
+          "chapterNote": "17 (just started). Reflection covered chapters 15–16.",
+          "progress": "11:23 AM ET check-in: How far did you get in The E-Myth today? Last I had you almost through chapter 14, so Management Strategy should be up next. He reported at 2:09 PM ET: “Just started 17.”",
+          "reflection": "Logged: just started chapter 17. Chapters 15 and 16 are where Gerber turns the org chart into something that actually runs. Some things to think about: 1. **The system is the manager.** Chapter 15's point is that you don't need brilliant managers, you need a management system: an operations manual with checklists, accountability, and standards for every role. Your bots are close to this already. Which of them would still do the job right if you rebuilt it tomorrow from its written instructions alone? 2. **Management as a marketing tool.** Gerber says the management system exists to produce a marketing result, meaning a business that finds and keeps customers profitably better than anyone else. If you sold a software or AI service, what's the one thing your system would have to deliver every time to keep a client coming back? 3. **You can't make people do anything.** Chapter 16 says you build an environment where doing the work well matters more than not doing it, and that the work reflects who we are. Turn that on yourself in the gym: what about your setup (time, place, plan) makes showing up the default instead of a decision? 4. **A game worth playing.** His rules include never creating a game you won't play yourself, having ways to win without ending the game, and changing the tactics now and then but never the strategy. What's your current game for staying sharp, and when did you last change the tactics? Chapter 17 is Marketing Strategy: who your customer is and why they buy. Good timing for the content-creator idea.",
           "apply": [
-            "not recoverable"
+            "none in the sent message"
           ],
-          "quotes": [],
+          "quotes": [
+            "none in the sent message"
+          ],
           "source": "chat"
         },
         {
@@ -1221,13 +1287,15 @@
           "bookId": "the-e-myth-revisited",
           "date": "2026-10-29",
           "chapter": "18",
-          "chapterNote": "18 (halfway)",
-          "progress": "Halfway through chapter 18.",
-          "reflection": "not recoverable",
+          "chapterNote": "18 (halfway). Reflection covered chapters 17–18.",
+          "progress": "11:19 AM ET check-in: Quick check-in: how far did you get in The E-Myth today? Last I had you, you'd just started chapter 17, so the end is close. He reported at 11:40 AM ET: “Halfway done with 18.”",
+          "reflection": "Logged: halfway through chapter 18. Chapter 17 was about the customer, and 18 is the one built for a systems engineer. Some things to think about: 1. **Who the customer is versus why they buy.** Gerber splits marketing into demographics (who your customer is) and psychographics (why they buy), and says what customers want is usually different from what you think they want. For the tech and AI channel idea, can you describe your viewer in one sentence? And separately, what makes them hit play: learning, entertainment, or the fear of falling behind on AI? 2. **Perceived needs.** In his framing, if the customer doesn't perceive a need, it doesn't exist for selling purposes, even when it's real. Think about a software or AI service you could offer a small business. Are you pitching the problem they actually feel, or the one you can see as an engineer? 3. **Hard, soft, and information systems.** Chapter 18 sorts a business into three kinds of systems: hard (things like computers), soft (people and ideas like scripts), and information (reports and numbers that show how the other two interact). Map your gym routine onto that: the equipment and gym, the program and you, and the log. Which of the three is weakest right now? 4. **A selling system, not a salesperson.** His selling system is scripted, rehearsed, and delivered the same way every time, so the result doesn't depend on who's having a good day. What in your work or your bot team still depends on you being sharp in the moment, and could become a script instead? After 18 you're down to the closing stretch. Co-Intelligence is ready for whenever you finish.",
           "apply": [
-            "not recoverable"
+            "none in the sent message"
           ],
-          "quotes": [],
+          "quotes": [
+            "none in the sent message"
+          ],
           "source": "chat"
         },
         {
@@ -1235,13 +1303,15 @@
           "bookId": "the-e-myth-revisited",
           "date": "2026-10-30",
           "chapter": "finished",
-          "chapterNote": "finished",
-          "progress": "Finished The E-Myth Revisited. Rating pending.",
-          "reflection": "not recoverable (reading log records that a recap was sent Oct 30; exact message text not available from accessible sources)",
+          "chapterNote": "finished. Recap covered the whole book.",
+          "progress": "11:20 AM ET check-in: Friday check-in: how far did you get in The E-Myth today? Last time you were halfway through chapter 18, so you might be at the final chapters by now. He reported at 11:25 AM ET: “I finished it.” Then: Finished, nicely done! Logging it now and putting your recap together. How would you rate it, 1 to 10? Co-Intelligence by Ethan Mollick (4h38m) is up next, ready whenever you want to start.",
+          "reflection": "That's your first book done, sir, in under two weeks of weekday listening. Here's the recap. **Key takeaways** - **The fatal assumption.** Knowing how to do the technical work doesn't mean you know how to run a business that does it. Most small businesses fail because a skilled technician has a burst of entrepreneurial energy and ends up building himself a job. - **Three roles in one person.** The Entrepreneur dreams, the Manager organizes, and the Technician does the work. A business needs all three in balance. - **Work on it, not in it.** Treat the business like a franchise prototype: documented systems that ordinary people can run the same way every time, built so you could hand it to a stranger or sell it. - **The development loop.** Innovation, Quantification, and Orchestration run continuously. Try something, measure it, then make what works the standard. - **The seven-step program.** Primary Aim (the life you want), Strategic Objective (what the business has to do for that life), Organizational, Management, People, Marketing, and Systems strategies, in that order. - **The last word.** Gerber's closing point is that the gap between where you are and where you want to be almost always comes from missing systems.",
           "apply": [
-            "not recoverable"
+            "**Two ways to apply it** 1. **Write your Primary Aim this weekend.** Keep it to one page: the life you want at 30, what the business has to provide for it, and who you want to be. Then make it the first file every new business idea has to pass through, before Sterling or Forge build anything. 2. **Build one prototype on paper before you build it in code.** Pick the side business you're most serious about and sketch the org chart with you in every box. Write a one-line position contract for each role, then start replacing your name with systems or bots, one box at a time. Your bot company is already doing this for your life, so do the same for a business."
           ],
-          "quotes": [],
+          "quotes": [
+            "none in the sent message"
+          ],
           "source": "chat"
         }
       ]

@@ -30,6 +30,26 @@ describe('sanitizeText', () => {
     assert.doesNotMatch(cleaned, /hour limit/i);
     assert.match(cleaned, /Rating pending/);
   });
+
+  it('strips Spotify-hours prose but keeps the check-in entry wording', () => {
+    const chapter = sanitizeText('7 (7 minutes left; listening paused — Spotify hours used up until the 19th)');
+    assert.equal(chapter, '7 (7 minutes left; listening paused)');
+    assert.doesNotMatch(chapter, /hours used up|Spotify hours/i);
+
+    const progress = sanitizeText(
+      "Your Spotify hours are used up until the 19th, so I'm guessing *The Mom Test* is paused. I can pause these 11 AM check-ins until your hours come back on the 19th. Conversation then moved to Spotify hour limits; My audio book limit hit while listening. Your Spotify audiobook hours should be back today, and the weekday check-ins are on again. I'll send you a heads-up that your hours are back. none sent (check-in only; once hours were back).",
+    );
+    assert.doesNotMatch(progress, /hour limit/i);
+    assert.doesNotMatch(progress, /hours used up/i);
+    assert.doesNotMatch(progress, /hours are back/i);
+    assert.doesNotMatch(progress, /hours come back/i);
+    assert.match(progress, /The Mom Test/);
+    assert.match(progress, /weekday check-ins are on again/);
+    assert.equal(findBlocked(progress).length, 0);
+
+    const labor = sanitizeText("what's the repeatable system you'd be selling, as opposed to just your hours writing C#?");
+    assert.match(labor, /hours writing C#/);
+  });
 });
 
 describe('assertPublicSafe', () => {

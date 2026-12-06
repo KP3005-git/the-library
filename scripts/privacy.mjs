@@ -36,6 +36,18 @@ const STRIP_RULES = [
   /Plan renews[^\n.]*/gi,
   /billing date[^\n.]*/gi,
   /\([^)]*availability and length[^)]*\)/gi,
+  /Spotify hours were due to reset(?:\s+[A-Z][a-z]{2}\s+\d{1,2})?/gi,
+  /Your Spotify hours are used up until the \d+(?:st|nd|rd|th)?/gi,
+  /Spotify hours(?: are)? used up until the \d+(?:st|nd|rd|th)?/gi,
+  /Your Spotify audiobook hours should be back today,?\s*(?:and\s*)?/gi,
+  /Spotify audiobook hours ran out mid-listen;?\s*/gi,
+  /(?:Conversation then )?moved to Spotify hour limits;?\s*/gi,
+  /My audio book limit hit while listening\.?\s*/gi,
+  /until your hours come back(?: on the \d+(?:st|nd|rd|th)?)?/gi,
+  /that your hours are back/gi,
+  /once hours were back/gi,
+  /your hours are back/gi,
+  /listening paused for hours/gi,
 ];
 
 export function findBlocked(text) {
@@ -86,6 +98,19 @@ function tidy(text) {
     .replace(/;\s*;/g, ';')
     .replace(/\s+\./g, '.')
     .replace(/[;,:]+$/g, '')
+    .replace(/\s+[—–]\s*([,;.)])/g, '$1')
+    .replace(/\s+[—–]\s*$/gm, '')
+    .replace(/\bYour\s+,/g, '')
+    .replace(/^,\s+/gm, '')
+    .replace(/\(\s*[—–;,]\s*/g, '(')
+    .replace(/\s+\)/g, ')')
+    .replace(/;\s*\./g, '.')
+    .replace(/\.{2,}/g, '.')
+    .replace(/\.\s*,\s*/g, '. ')
+    .replace(/\s+\./g, '.')
+    .replace(/,\s*,/g, ',')
+    .replace(/^,\s+/gm, '')
+    .replace(/\s{2,}/g, ' ')
     .trim();
 }
 
