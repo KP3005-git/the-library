@@ -116,7 +116,10 @@ function tidy(text) {
 
 export function sanitizeText(text) {
   if (text == null) return text;
-  let result = String(text);
+  let result = String(text).replace(
+    /^swapped (.+?) for [^.]+\. \1 returned to the top of the queue\.?$/i,
+    '$1 returned to the top of the queue.',
+  );
   for (const rule of STRIP_RULES) {
     result = result.replace(rule, '');
   }

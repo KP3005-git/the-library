@@ -31,7 +31,7 @@
         <noscript>Enable JavaScript to open the catalog.</noscript>
         <article class="book" id="current-book" hidden>
           <p class="label">Current audiobook</p>
-          <h1 id="book-title"></h1>
+          <h1><a class="current-book-link" id="book-title"></a></h1>
           <p class="byline" id="book-author"></p>
           <dl class="book-facts">
             <div><dt>Listening time</dt><dd id="book-duration"></dd></div>
@@ -82,6 +82,12 @@
         <div id="shelf-content" hidden>
           <ul class="shelf-stats" id="shelf-stats" role="list" aria-label="Library stats"></ul>
           <ul class="library-list" id="finished-list" role="list" aria-label="Finished books"></ul>
+        </div>
+      </section>
+      <section id="book-detail" aria-label="Book detail" hidden>
+        <a class="book-back" id="book-back" href="#now"><span aria-hidden="true">←</span> Back</a>
+        <div id="book-detail-content">
+          <p id="book-detail-status" role="status">Opening the catalog…</p>
         </div>
       </section>
     </main>

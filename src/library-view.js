@@ -1,15 +1,12 @@
-import { formatDay } from './now.js';
-
-function node(tag, text, className) {
-  const item = document.createElement(tag);
-  if (text !== undefined) item.textContent = text;
-  if (className) item.className = className;
-  return item;
-}
+import { bookDate, node } from './view.js';
 
 function bookRow(book, headingTag) {
-  const row = node('li', undefined, 'library-row');
-  row.append(node(headingTag, book.title, 'row-title'), node('p', book.author, 'row-author'));
+  const row = node('a', undefined, 'library-row');
+  row.href = `#book/${book.id}`;
+  const title = node(headingTag, book.title, 'row-title');
+  title.id = `row-title-${book.id}`;
+  row.setAttribute('aria-labelledby', title.id);
+  row.append(title, node('p', book.author, 'row-author'));
   return row;
 }
 
@@ -20,14 +17,6 @@ function upcomingRow(book) {
     node('p', book.category, 'topic-tag'),
   );
   return row;
-}
-
-function bookDate(label, date) {
-  const time = node('time', formatDay(date));
-  time.dateTime = date;
-  const item = node('span', `${label} `);
-  item.append(time);
-  return item;
 }
 
 function finishedRow(book) {
@@ -49,11 +38,19 @@ function finishedRow(book) {
   return row;
 }
 
+function listItem(renderRow) {
+  return (book) => {
+    const item = node('li');
+    item.append(renderRow(book));
+    return item;
+  };
+}
+
 export function renderLibrary({ queue, bench, benchLabel, finished, stats }) {
   document.getElementById('future-picks-heading').textContent = benchLabel;
-  document.getElementById('queue-list').replaceChildren(...queue.map(upcomingRow));
-  document.getElementById('bench-list').replaceChildren(...bench.map(upcomingRow));
-  document.getElementById('finished-list').replaceChildren(...finished.map(finishedRow));
+  document.getElementById('queue-list').replaceChildren(...queue.map(listItem(upcomingRow)));
+  document.getElementById('bench-list').replaceChildren(...bench.map(listItem(upcomingRow)));
+  document.getElementById('finished-list').replaceChildren(...finished.map(listItem(finishedRow)));
 
   const items = [
     [stats.finished, 'finished'],

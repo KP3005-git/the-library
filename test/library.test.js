@@ -55,11 +55,11 @@ test('rows expose only display fields, including when source books contain extra
     books: catalog.books.map((book) => ({ ...book, queueReason: privateReason })),
   });
   for (const row of [...model.queue, ...model.bench]) {
-    assert.deepEqual(Object.keys(row).sort(), ['author', 'category', 'duration', 'narrator', 'title']);
+    assert.deepEqual(Object.keys(row).sort(), ['author', 'category', 'duration', 'id', 'narrator', 'title']);
   }
   for (const row of model.finished) {
     assert.deepEqual(Object.keys(row).sort(), [
-      'author', 'duration', 'finished', 'notes', 'rating', 'reflections', 'started', 'title',
+      'author', 'duration', 'finished', 'id', 'notes', 'rating', 'reflections', 'started', 'title',
     ]);
   }
   assert.ok(!JSON.stringify(model).includes(privateReason));
