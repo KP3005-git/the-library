@@ -1,19 +1,11 @@
-function durationMinutes(duration) {
-  const match = /^(\d+)h\s*(\d{2})m$/.exec(duration);
-  return match ? Number(match[1]) * 60 + Number(match[2]) : null;
-}
-
-function formatDuration(minutes) {
-  if (minutes === null) return '—';
-  return `${Math.floor(minutes / 60)}h ${String(minutes % 60).padStart(2, '0')}m`;
-}
+import { durationMinutes, formatDuration, formatDurationMinutes } from './duration.js';
 
 function upcomingRow({ id, title, author, duration, narrator, category }) {
   return {
     id,
     title,
     author,
-    duration: formatDuration(durationMinutes(duration)),
+    duration: formatDuration(duration),
     narrator: narrator || '—',
     category: category?.replace(/(^|[\s/])\p{L}/gu, (part) => part.toUpperCase()) || '—',
   };
@@ -30,7 +22,7 @@ export function buildLibrary({ books }) {
     id: book.id,
     title: book.title,
     author: book.author,
-    duration: formatDuration(durationMinutes(book.duration)),
+    duration: formatDuration(book.duration),
     started: book.started,
     finished: book.finished,
     rating: book.rating?.value == null ? null : `${book.rating.value}/${book.rating.scale}`,
@@ -50,7 +42,7 @@ export function buildLibrary({ books }) {
       current: books.filter(({ status }) => status === 'current').length,
       queue: queue.length,
       bench: bench.length,
-      finishedTime: formatDuration(minutes),
+      finishedTime: formatDurationMinutes(minutes),
       rated,
       pending: finished.length - rated,
     },

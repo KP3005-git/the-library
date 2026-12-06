@@ -1,7 +1,9 @@
+import { formatDuration, formatDurationsInText } from './duration.js';
 import { backHashFor, buildBook, parseBookHash } from './book.js';
 import { renderBook } from './book-view.js';
 import { buildLibrary } from './library.js';
 import { renderLibrary } from './library-view.js';
+import { setupInstallHint, setupWorkerUpdates } from './pwa.js';
 import { buildNow, formatDay, localDay } from './now.js';
 
 const element = (id) => document.getElementById(id);
@@ -45,6 +47,13 @@ function showSection(event) {
   if (event) window.scrollTo(0, 0);
 }
 
+document.querySelector('.skip-link').addEventListener('click', (event) => {
+  event.preventDefault();
+  const content = element('content');
+  content.focus({ preventScroll: true });
+  content.scrollIntoView();
+});
+
 window.addEventListener('hashchange', showSection);
 showSection();
 
@@ -59,7 +68,7 @@ function renderNow(catalog) {
   element('book-title').textContent = book.title;
   element('book-title').href = `#book/${book.id}`;
   element('book-author').textContent = book.author;
-  element('book-duration').textContent = book.duration || '—';
+  element('book-duration').textContent = formatDuration(book.duration);
   element('book-narrator').textContent = book.narrator || '—';
   element('book-topic').textContent = book.category || '—';
   setDate('book-assigned', book.assigned);
@@ -78,7 +87,7 @@ function renderNow(catalog) {
 
   if (update) {
     setDate('update-date', update.date);
-    element('update-text').textContent = update.excerpt;
+    element('update-text').textContent = formatDurationsInText(update.excerpt);
     element('latest-update').hidden = false;
   }
 
@@ -102,6 +111,5 @@ openCatalog().catch((error) => {
   }
 });
 
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(console.error);
-}
+setupInstallHint();
+if ('serviceWorker' in navigator) setupWorkerUpdates(navigator.serviceWorker).catch(console.error);

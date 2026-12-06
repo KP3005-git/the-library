@@ -14,3 +14,10 @@ export function bookDate(label, date) {
   item.append(time);
   return item;
 }
+
+export function appendBoldText(element, text) {
+  if (text == null) return;
+  for (const [index, part] of text.split(/\*\*([^*]+)\*\*/).entries()) {
+    if (part) element.append(index % 2 ? node('strong', part) : part);
+  }
+}

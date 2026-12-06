@@ -1,4 +1,5 @@
-import { bookDate, node } from './view.js';
+import { formatDuration, formatDurationsInText } from './duration.js';
+import { appendBoldText, bookDate, node } from './view.js';
 
 function fact(label, value) {
   const item = node('div');
@@ -13,7 +14,7 @@ function metadata(book) {
   const title = node('h1', book.title);
   title.tabIndex = -1;
   const facts = node('dl', undefined, 'book-facts');
-  facts.append(fact('Listening time', book.duration || '—'), fact('Narrator', book.narrator || '—'));
+  facts.append(fact('Listening time', formatDuration(book.duration)), fact('Narrator', book.narrator || '—'));
   for (const [label, date] of [['Assigned', book.assigned], ['Started', book.started], ['Finished', book.finished]]) {
     if (date) facts.append(fact(label, bookDate('', date)));
   }
@@ -54,7 +55,9 @@ function section(title, id, entries, emptyText, renderEntry, listTag = 'ul') {
 
 function labeledLine(label, text) {
   const line = node('p', undefined, 'detail-line');
-  line.append(node('strong', label), ' ', text);
+  line.append(node('strong', label), ' ');
+  if (label === 'Apply') appendBoldText(line, text);
+  else line.append(text);
   return line;
 }
 
@@ -93,13 +96,15 @@ function entryHeader({ date, time, chapter, chapterNote }) {
 
 function progressEntry(entry) {
   const item = node('li', undefined, entry.kind === 'event' ? 'progress-event' : 'progress-chapter');
-  item.append(entryHeader(entry), node('p', entry.text));
+  item.append(entryHeader(entry), node('p', formatDurationsInText(entry.text)));
   return item;
 }
 
 function reflectionEntry(entry) {
   const item = node('li');
-  item.append(entryHeader(entry), node('p', entry.reflection));
+  const reflection = node('p');
+  appendBoldText(reflection, entry.reflection);
+  item.append(entryHeader(entry), reflection);
   for (const line of entry.apply) item.append(labeledLine('Apply', line));
   return item;
 }

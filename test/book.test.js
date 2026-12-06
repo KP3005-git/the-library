@@ -97,3 +97,11 @@ test('private source fields are excluded from the detail model at every level', 
     assert.ok(!json.includes(excluded));
   }
 });
+
+test('a book hash resolves to a book and Back keeps the tab that opened it', () => {
+  const book = buildBook(catalog, parseBookHash('#book/atomic-habits'));
+  assert.equal(book.id, 'atomic-habits');
+  assert.equal(backHashFor(book, '#now'), '#now');
+  assert.equal(backHashFor(book), '#shelf');
+  assert.equal(parseBookHash('#content'), null);
+});

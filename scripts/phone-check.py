@@ -13,6 +13,7 @@ def check_now(page):
     expect(page.locator(".wordmark")).to_have_text("The Library")
     expect(page.locator(".wordmark")).to_be_visible()
     expect(page.get_by_role("heading", name="How to Win Friends and Influence People")).to_be_visible()
+    expect(page.locator("#book-duration")).to_have_text("7h 18m")
     expect(page.get_by_text("Not started", exact=True)).to_be_visible()
     expect(page.locator("blockquote")).not_to_have_text("")
     expect(page.locator("blockquote")).to_be_visible()
@@ -80,6 +81,7 @@ def check_book(page, title):
 
 def check_atomic_habits(page):
     detail = check_book(page, "Atomic Habits")
+    expect(detail.get_by_text("5h 35m", exact=True)).to_be_visible()
     rating = detail.get_by_text("7.5/10", exact=True)
     expect(rating).to_be_visible()
     assert rating.evaluate("""element => {
@@ -128,7 +130,45 @@ def main():
         check_now(page)
         check_width(page)
         expect(page.locator(".masthead img")).to_have_js_property("naturalWidth", 180)
+        for name, value in (
+            ("apple-mobile-web-app-title", "Library"),
+            ("apple-mobile-web-app-capable", "yes"),
+            ("apple-mobile-web-app-status-bar-style", "default"),
+        ):
+            expect(page.locator(f'meta[name="{name}"]')).to_have_attribute("content", value)
+        expect(page.locator('link[rel="apple-touch-icon"]')).to_have_attribute(
+            "href", "./assets/icon-180.png"
+        )
+
+        hint = page.locator("#install-hint")
+        if not hint.is_visible():
+            page.evaluate("""() => {
+                const event = new Event('beforeinstallprompt', { cancelable: true });
+                event.prompt = async () => {};
+                event.userChoice = Promise.resolve({ outcome: 'accepted' });
+                window.dispatchEvent(event);
+            }""")
+        expect(hint).to_be_visible()
+        check_now(page)
+        check_width(page)
+        dismiss = hint.get_by_role("button", name="Dismiss install hint")
+        assert dismiss.bounding_box()["height"] >= 44
+        install = hint.get_by_role("button", name="Install", exact=True)
+        if install.is_visible():
+            assert install.bounding_box()["height"] >= 44
+        capture(page, "install-390.png")
+        dismiss.click()
+        page.reload()
+        check_now(page)
+        expect(hint).to_be_hidden()
         capture(page, "now-390.png")
+
+        skip = page.get_by_role("link", name="Skip to content")
+        page.keyboard.press("Tab")
+        expect(skip).to_be_focused()
+        page.keyboard.press("Enter")
+        expect(page.locator("main")).to_be_focused()
+        assert page.url == URL
 
         check_up_next(page)
         capture(page, "up-next-390.png")
@@ -136,16 +176,21 @@ def main():
         capture(page, "shelf-390.png")
         page.get_by_role("link", name="Atomic Habits", exact=True).click()
         detail = check_atomic_habits(page)
+        expect(detail.get_by_role("heading", name="Atomic Habits", exact=True)).to_be_focused()
+        expect(detail.get_by_role("region", name="Reflections").locator("li > p > strong").first).to_be_visible()
         capture(page, "atomic-habits-390.png")
         detail.get_by_role("link", name="Back").click()
         expect(page.get_by_role("heading", name="Shelf", exact=True)).to_be_visible()
         expect(page.get_by_role("link", name="Shelf", exact=True)).to_have_attribute("aria-current", "page")
+
+        expect(page.get_by_role("link", name="Shelf", exact=True)).to_be_focused()
 
         page.goto(URL + "#book/the-e-myth-revisited")
         detail = check_book(page, "The E-Myth Revisited")
         reflections = detail.get_by_role("region", name="Reflections")
         expect(reflections.get_by_role("listitem")).to_have_count(11)
         expect(reflections.get_by_role("listitem").first).to_be_visible()
+        expect(reflections.locator("li > p > strong").first).to_be_visible()
         expect(detail.get_by_text("No notes yet.", exact=True)).to_be_visible()
         expect(detail.get_by_text("No quotes yet.", exact=True)).to_be_visible()
         expect(detail.get_by_text("Rating pending", exact=True)).to_be_visible()
@@ -168,6 +213,7 @@ def main():
         page.get_by_role("link", name="How to Win Friends and Influence People", exact=True).click()
         detail = check_book(page, "How to Win Friends and Influence People")
         expect(detail.get_by_text(re.compile("^none sent"))).to_be_visible()
+        expect(detail.get_by_text("7h 18m", exact=True)).to_be_visible()
         expect(detail.get_by_role("link", name="Back")).to_have_attribute("href", "#now")
         detail.get_by_role("link", name="Back").click()
 
@@ -179,6 +225,7 @@ def main():
         assert response and response.from_service_worker, "The offline reload missed the service worker."
         check_now(page)
         check_width(page)
+        expect(hint).to_be_hidden()
         capture(page, "now-offline-390.png")
         check_up_next(page)
         check_shelf(page)

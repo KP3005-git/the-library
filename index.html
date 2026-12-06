@@ -4,6 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6eee0">
+  <meta name="apple-mobile-web-app-title" content="Library">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <title>The Library</title>
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" href="./assets/icon-192.png" type="image/png">
@@ -13,6 +16,7 @@
 </head>
 <body>
   <div class="shell">
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="masthead">
       <img src="./assets/icon-180.png" width="48" height="48" alt="">
       <span class="wordmark">The Library</span>
@@ -25,7 +29,18 @@
       <a href="#shelf">Shelf</a>
     </nav>
 
-    <main>
+    <div class="notice" id="install-hint" hidden>
+      <p id="install-message" role="status"></p>
+      <button type="button" id="install-app" hidden>Install</button>
+      <button type="button" id="dismiss-install" aria-label="Dismiss install hint">Dismiss</button>
+    </div>
+    <div class="notice" id="worker-update" hidden>
+      <p role="status">A new version is ready</p>
+      <button type="button" id="refresh-app">Refresh</button>
+      <button type="button" id="dismiss-update" aria-label="Dismiss update notice">Dismiss</button>
+    </div>
+
+    <main id="content" tabindex="-1">
       <section id="now" aria-label="Now">
         <p id="status" role="status">Opening the catalog…</p>
         <noscript>Enable JavaScript to open the catalog.</noscript>
