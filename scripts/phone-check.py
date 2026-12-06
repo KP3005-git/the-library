@@ -23,9 +23,48 @@ def check_now(page):
     )
     for name in ("Now", "Up Next", "Shelf"):
         expect(page.get_by_role("link", name=name, exact=True)).to_be_visible()
+
+
+def check_width(page):
     assert page.evaluate(
         "innerWidth === 390 && document.documentElement.scrollWidth === innerWidth"
     ), "The layout overflows a 390px viewport."
+
+
+def open_tab(page, name):
+    tab = page.get_by_role("link", name=name, exact=True)
+    tab.click()
+    expect(tab).to_have_attribute("aria-current", "page")
+    expect(page.get_by_role("heading", name=name, exact=True)).to_be_visible()
+    expect(page.locator("#now")).to_be_hidden()
+    return page.get_by_role("region", name=name, exact=True)
+
+
+def check_up_next(page):
+    section = open_tab(page, "Up Next")
+    queue = section.get_by_role("region", name="Queue").get_by_role("listitem")
+    expect(queue).to_have_count(6)
+    for index, title in enumerate(("The Like Switch", "Die With Zero")):
+        expect(queue.nth(index).get_by_role("heading", name=title)).to_be_visible()
+    future = section.get_by_role("region", name="Future picks")
+    expect(future.get_by_role("heading", name="Built to Sell")).to_be_visible()
+    check_width(page)
+
+
+def check_shelf(page):
+    section = open_tab(page, "Shelf")
+    stats = section.get_by_role("list", name="Library stats")
+    expect(stats).to_be_visible()
+    expect(stats.get_by_role("listitem")).to_have_text([
+        "4 finished", "1 in progress", "6 queued", "3 on the bench",
+        "22h 08m finished listen time", "1 rating in", "3 ratings pending",
+    ])
+    atomic = section.get_by_role("listitem").filter(has=page.get_by_role("heading", name="Atomic Habits"))
+    expect(atomic.get_by_text("7.5/10", exact=True)).to_be_visible()
+    mom = section.get_by_role("listitem").filter(has=page.get_by_role("heading", name="The Mom Test"))
+    expect(mom.get_by_text("Rating pending", exact=True)).to_be_visible()
+    expect(section.get_by_text("Rating pending", exact=True)).to_have_count(3)
+    check_width(page)
 
 
 def main():
@@ -53,18 +92,14 @@ def main():
         assert redirect.headers["location"] == "/the-library/"
         page.goto(URL)
         check_now(page)
+        check_width(page)
         expect(page.locator(".masthead img")).to_have_js_property("naturalWidth", 180)
         capture(page, "now-390.png")
 
-        for name in ("Up Next", "Shelf"):
-            tab = page.get_by_role("link", name=name, exact=True)
-            tab.click()
-            expect(tab).to_have_attribute("aria-current", "page")
-            expect(page.get_by_role("heading", name=name, exact=True)).to_be_visible()
-            expect(page.get_by_role("region", name=name).get_by_text("Coming in a later phase.")).to_be_visible()
-            expect(page.locator("#now")).to_be_hidden()
-            if name == "Up Next":
-                capture(page, "now-up-next-placeholder-390.png")
+        check_up_next(page)
+        capture(page, "up-next-390.png")
+        check_shelf(page)
+        capture(page, "shelf-390.png")
         page.get_by_role("link", name="Now", exact=True).click()
 
         page.wait_for_function("navigator.serviceWorker.controller !== null")
@@ -74,7 +109,10 @@ def main():
         response = page.reload()
         assert response and response.from_service_worker, "The offline reload missed the service worker."
         check_now(page)
+        check_width(page)
         capture(page, "now-offline-390.png")
+        check_up_next(page)
+        check_shelf(page)
         browser.close()
 
     print("390px layout, navigation and offline reload passed.")

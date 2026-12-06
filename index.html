@@ -62,13 +62,27 @@
         </section>
       </section>
 
-      <section class="placeholder" id="up-next" aria-labelledby="up-next-heading" hidden>
+      <section class="library-view" id="up-next" aria-labelledby="up-next-heading" hidden>
         <h1 id="up-next-heading">Up Next</h1>
-        <p>Coming in a later phase.</p>
+        <p id="up-next-status" role="status">Opening the catalog…</p>
+        <div id="up-next-content" hidden>
+          <section class="library-group" aria-labelledby="queue-heading">
+            <h2 class="label" id="queue-heading">Queue</h2>
+            <ol class="library-list queue-list" id="queue-list"></ol>
+          </section>
+          <section class="library-group" aria-labelledby="future-picks-heading">
+            <h2 class="label" id="future-picks-heading"></h2>
+            <ul class="library-list" id="bench-list" role="list"></ul>
+          </section>
+        </div>
       </section>
-      <section class="placeholder" id="shelf" aria-labelledby="shelf-heading" hidden>
+      <section class="library-view" id="shelf" aria-labelledby="shelf-heading" hidden>
         <h1 id="shelf-heading">Shelf</h1>
-        <p>Coming in a later phase.</p>
+        <p id="shelf-status" role="status">Opening the catalog…</p>
+        <div id="shelf-content" hidden>
+          <ul class="shelf-stats" id="shelf-stats" role="list" aria-label="Library stats"></ul>
+          <ul class="library-list" id="finished-list" role="list" aria-label="Finished books"></ul>
+        </div>
       </section>
     </main>
   </div>
