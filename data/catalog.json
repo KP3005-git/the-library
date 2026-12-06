@@ -1,0 +1,1319 @@
+{
+  "generatedAt": "2026-12-06T21:43:08.511Z",
+  "sourceSnapshot": "library-migration",
+  "currentId": "how-to-win-friends-and-influence-people",
+  "books": [
+    {
+      "title": "How to Win Friends and Influence People",
+      "author": "Dale Carnegie",
+      "duration": "7h18m",
+      "narrator": "Andrew Macmillan",
+      "category": "communication",
+      "spotifyUrl": "https://open.spotify.com/show/3UfAQ6yAJQqHjifKaQ2Nm5",
+      "status": "current",
+      "queueOrder": null,
+      "assigned": "2026-12-04",
+      "started": null,
+      "finished": null,
+      "rating": {
+        "value": null,
+        "scale": 10,
+        "pending": false
+      },
+      "id": "how-to-win-friends-and-influence-people",
+      "progress": [
+        {
+          "date": "2026-12-04",
+          "time": "11:17 AM",
+          "chapter": "finished",
+          "chapterNote": "finished",
+          "text": "daily check-in; asked whether he's started How to Win Friends and Influence People and which chapter (no chapter reported yet; Atomic Habits finished Dec 3)",
+          "kind": "chapter"
+        }
+      ],
+      "points": [],
+      "quotes": [],
+      "reflections": [
+        {
+          "id": "how-to-win-friends-and-influence-people-2026-12-04",
+          "bookId": "how-to-win-friends-and-influence-people",
+          "date": "2026-12-04",
+          "chapter": "not-started",
+          "chapterNote": "not started",
+          "progress": "Assigned as the current book (swapped in for Die With Zero). 11:17 AM ET daily check-in asked whether he had started and which chapter; no chapter reported. Exact check-in text: not recoverable.",
+          "reflection": "none sent (not started)",
+          "apply": [],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "how-to-win-friends-and-influence-people-2026-12-06",
+          "bookId": "how-to-win-friends-and-influence-people",
+          "date": "2026-12-06",
+          "chapter": "not-started",
+          "chapterNote": "not started",
+          "progress": "Check-in asked if he got a start and what chapter he reached. He said he did not read today yet.",
+          "reflection": "Did you get a start on How to Win Friends and Influence People today? If so, what chapter did you reach? I'll send reflections once I know.\n\n Follow-up after he said he had not read: No problem, sir. Whenever you start How to Win Friends, tell me the chapter and I'll send reflections then.",
+          "apply": [],
+          "quotes": [],
+          "source": "chat"
+        }
+      ]
+    },
+    {
+      "title": "The Like Switch",
+      "author": "Jack Schafer and Marvin Karlins",
+      "duration": "7h40m",
+      "narrator": "George Newbern",
+      "category": "relationships/communication",
+      "spotifyUrl": "https://open.spotify.com/show/2rJlySB7jYjM3AgNDSXpl2",
+      "status": "queue",
+      "queueOrder": 1,
+      "assigned": "2026-12-04",
+      "started": null,
+      "finished": null,
+      "rating": {
+        "value": null,
+        "scale": 10,
+        "pending": false
+      },
+      "id": "the-like-switch",
+      "progress": [
+        {
+          "date": "2026-12-04",
+          "time": null,
+          "chapter": null,
+          "chapterNote": null,
+          "text": "queued The Like Switch (relationships/communication, 7h40m, narr. George Newbern; verified on Spotify Dec 4) as the next book after How to Win Friends. Die With Zero stays next after that. No More Mr. Nice Guy remains later in the queue.",
+          "kind": "event"
+        }
+      ],
+      "points": [],
+      "quotes": [],
+      "reflections": []
+    },
+    {
+      "title": "Die With Zero",
+      "author": "Bill Perkins",
+      "duration": "5h11m",
+      "narrator": "Bill Perkins",
+      "category": "personal finance",
+      "spotifyUrl": "https://open.spotify.com/show/1IBqR7EEsMNvkNjoEmhz23",
+      "status": "queue",
+      "queueOrder": 2,
+      "assigned": null,
+      "started": null,
+      "finished": null,
+      "rating": {
+        "value": null,
+        "scale": 10,
+        "pending": false
+      },
+      "id": "die-with-zero",
+      "progress": [
+        {
+          "date": "2026-12-04",
+          "time": null,
+          "chapter": null,
+          "chapterNote": null,
+          "text": "swapped Die With Zero for How to Win Friends and Influence People (communication; 7h18m, narr. Andrew Macmillan; re-verified on Spotify Dec 4). Die With Zero returned to the top of the queue.",
+          "kind": "event"
+        }
+      ],
+      "points": [],
+      "quotes": [],
+      "reflections": []
+    },
+    {
+      "title": "No More Mr. Nice Guy",
+      "author": "Robert Glover",
+      "duration": "6h40m",
+      "narrator": "Robert Glover",
+      "category": "relationships",
+      "spotifyUrl": "https://open.spotify.com/show/3dMp9A0QPbtLnFX9Dbo2dq",
+      "status": "queue",
+      "queueOrder": 3,
+      "assigned": null,
+      "started": null,
+      "finished": null,
+      "rating": {
+        "value": null,
+        "scale": 10,
+        "pending": false
+      },
+      "id": "no-more-mr-nice-guy",
+      "progress": [],
+      "points": [],
+      "quotes": [],
+      "reflections": []
+    },
+    {
+      "title": "$100M Offers",
+      "author": "Alex Hormozi",
+      "duration": "3h48m",
+      "narrator": "Alex Hormozi",
+      "category": "work skills",
+      "spotifyUrl": "https://open.spotify.com/show/779gKGD2IDgjN4mQjBO7y4",
+      "status": "queue",
+      "queueOrder": 4,
+      "assigned": null,
+      "started": null,
+      "finished": null,
+      "rating": {
+        "value": null,
+        "scale": 10,
+        "pending": false
+      },
+      "id": "100m-offers",
+      "progress": [],
+      "points": [],
+      "quotes": [],
+      "reflections": []
+    },
+    {
+      "title": "The Subtle Art of Not Giving a F*ck",
+      "author": "Mark Manson",
+      "duration": "5h17m",
+      "narrator": "Roger Wayne",
+      "category": "self-improvement",
+      "spotifyUrl": "https://open.spotify.com/show/4nWWkORsA650CoeCeAIi2K",
+      "status": "queue",
+      "queueOrder": 5,
+      "assigned": null,
+      "started": null,
+      "finished": null,
+      "rating": {
+        "value": null,
+        "scale": 10,
+        "pending": false
+      },
+      "id": "the-subtle-art-of-not-giving-a-fck",
+      "progress": [],
+      "points": [],
+      "quotes": [],
+      "reflections": []
+    },
+    {
+      "title": "The Money Book for the Young, Fabulous & Broke",
+      "author": "Suze Orman",
+      "duration": "5h53m",
+      "narrator": "Suze Orman",
+      "category": "personal finance",
+      "spotifyUrl": "https://open.spotify.com/show/4jTCTOPQxvOjsEGiEBKBT6",
+      "status": "queue",
+      "queueOrder": 6,
+      "assigned": null,
+      "started": null,
+      "finished": null,
+      "rating": {
+        "value": null,
+        "scale": 10,
+        "pending": false
+      },
+      "id": "the-money-book-for-the-young-fabulous-broke",
+      "progress": [],
+      "points": [],
+      "quotes": [],
+      "reflections": []
+    },
+    {
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "duration": "5h35m",
+      "narrator": "James Clear",
+      "category": null,
+      "spotifyUrl": "https://open.spotify.com/show/40ygvasZaqVMMBkgYoUy8C",
+      "status": "finished",
+      "queueOrder": null,
+      "assigned": "2026-11-16",
+      "started": null,
+      "finished": "2026-12-03",
+      "rating": {
+        "value": 7.5,
+        "scale": 10,
+        "pending": false
+      },
+      "id": "atomic-habits",
+      "progress": [
+        {
+          "date": "2026-12-03",
+          "time": "11:19 AM",
+          "chapter": null,
+          "chapterNote": null,
+          "text": "daily check-in; asked which chapter of Atomic Habits he reached (last report: middle of ch20, Dec 2)",
+          "kind": "event"
+        },
+        {
+          "date": "2026-12-03",
+          "time": null,
+          "chapter": "finished",
+          "chapterNote": "finished",
+          "text": "finished Atomic Habits (rating 7.5/10). Next book: Die With Zero (personal finance; 5h11m; re-verified on Spotify Dec 3).",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "11:31 AM",
+          "chapter": "20",
+          "chapterNote": "middle of chapter 20",
+          "text": "middle of chapter 20 of Atomic Habits",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-12-02",
+          "time": "11:16 AM",
+          "chapter": null,
+          "chapterNote": null,
+          "text": "daily check-in; asked which chapter of Atomic Habits he reached (last report: beginning of ch16, Dec 1)",
+          "kind": "event"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "11:18 AM",
+          "chapter": null,
+          "chapterNote": null,
+          "text": "daily check-in; asked which chapter of Atomic Habits he reached (last report: almost done with ch11, Nov 30)",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-12-01",
+          "time": null,
+          "chapter": "16",
+          "chapterNote": "beginning of chapter 16",
+          "text": "beginning of chapter 16 of Atomic Habits",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "11:31 AM",
+          "chapter": "11",
+          "chapterNote": "almost done with chapter 11",
+          "text": "almost done with chapter 11 of Atomic Habits",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-11-30",
+          "time": null,
+          "chapter": "10",
+          "chapterNote": "on chapter 10",
+          "text": "on chapter 10 of Atomic Habits",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-11-25",
+          "time": null,
+          "chapter": null,
+          "chapterNote": null,
+          "text": "post-reset check-in; asked which chapter of Atomic Habits he is on and whether to resume the paused Monday book pick and weekday 11 AM check-ins. Team book-lessons file started with The Mom Test.",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-11-16",
+          "time": null,
+          "chapter": "finished",
+          "chapterNote": "finished",
+          "text": "Atomic Habits assigned as book of the week (Mom Test not yet finished",
+          "kind": "chapter"
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "title": "You fall to the level of your systems, not your goals. Small habits compound.",
+          "when": "He sets a lift target, a project finish line, or a job-search goal without a daily process.",
+          "who": [
+            "Titan",
+            "Forge",
+            "Sterling",
+            "Jarvis"
+          ],
+          "apply": "For lifting, side projects, or LinkedIn follow-up, ask what the repeatable system is this week, not only the end goal."
+        },
+        {
+          "n": 2,
+          "title": "Every action is a vote for the type of person you want to become.",
+          "when": "He shows up or skips a workout, a coding session, a customer conversation, or a dating follow-through.",
+          "who": [
+            "Titan",
+            "Forge",
+            "Sienna"
+          ],
+          "apply": "Frame the next small rep as identity: \"I'm the type of person who trains,\" \"who ships,\" or \"who follows through,\" then take one vote today."
+        },
+        {
+          "n": 3,
+          "title": "Environment matters more than motivation. Design the space so the good habit is obvious and easy.",
+          "when": "He is relying on willpower to train, read, eat well, or start a side-project session.",
+          "who": [
+            "Titan",
+            "Jarvis",
+            "Forge"
+          ],
+          "apply": "Set up the cue in advance (gym bag packed, project already open, phone out of reach) so the habit does not depend on feeling motivated."
+        },
+        {
+          "n": 4,
+          "title": "A bad habit is usually serving a deeper need (relief, connection, status). Reframe \"have to\" as \"get to.\" (ch10)",
+          "when": "He talks about a habit as a burden, or a craving shows up (scrolling, skipping a workout, putting off a hard talk).",
+          "who": [
+            "Titan",
+            "Sienna",
+            "Jarvis"
+          ],
+          "apply": "Name the need under the craving and offer a better way to meet it. For training or work, shift \"I have to\" to \"I get to.\""
+        },
+        {
+          "n": 5,
+          "title": "Walk slowly, but never backward. Get reps in; don't stay in motion (planning) instead of taking action. (ch11)",
+          "when": "He is researching, planning, or optimizing Sports Hub, King Maker, the grandpa rental site, or a workout program instead of doing the next small step.",
+          "who": [
+            "Forge",
+            "Sterling",
+            "Titan"
+          ],
+          "apply": "One shipped next step beats more planning: a conversation, a commit, a workout. Planning is useful only if it leads to a result."
+        },
+        {
+          "n": 6,
+          "title": "Make the good habit the path of least resistance. Reduce friction for good habits; add friction for bad ones. Prime the space so the next action is easy. (ch12)",
+          "when": "A workout, coding session, or deep-work block keeps dying in the setup, or a distraction (phone, social) is one tap away.",
+          "who": [
+            "Titan",
+            "Forge",
+            "Jarvis"
+          ],
+          "apply": "Reset the room for the next session (gym bag packed, project already open). Add a little friction to the distraction (phone in another room, apps off the home screen)."
+        },
+        {
+          "n": 7,
+          "title": "Use the Two-Minute Rule: start so small it's easy to show up. A habit must be established before it can be improved. (ch13)",
+          "when": "He is waiting to feel ready for a full workout, a long coding block, or a \"real\" session on a side project.",
+          "who": [
+            "Titan",
+            "Forge"
+          ],
+          "apply": "Shrink the start: tie the shoes, open the repo, write the first line. The point is to show up; the rest can follow."
+        },
+        {
+          "n": 8,
+          "title": "Make good habits inevitable and bad habits impossible. Use a commitment device or a onetime setup so you don't rely on willpower in the moment. (ch14)",
+          "when": "He is counting on future-him to start the workout, ship the next feature, or stay off a distraction.",
+          "who": [
+            "Forge",
+            "Titan",
+            "Jarvis"
+          ],
+          "apply": "Decide once, in advance: a scheduled gym time, a blocked site, a project already queued. Be the architect of the next session, not the victim of the moment."
+        },
+        {
+          "n": 9,
+          "title": "What gets rewarded gets repeated. Make the habit satisfying now, not only later. (ch15)",
+          "when": "The payoff of training, building, or staying sharp is delayed, and a quicker distraction is more satisfying in the moment.",
+          "who": [
+            "Titan",
+            "Forge",
+            "Sienna",
+            "Sterling"
+          ],
+          "apply": "Attach a small, immediate win to the habit you want (a checkmark, a short \"done\" note, closing the session on a shipped step) so it feels worth repeating tomorrow."
+        },
+        {
+          "n": 10,
+          "title": "Track the habit so progress is visible. Never miss twice. (ch16)",
+          "when": "A workout, coding session, or other daily practice slips, or he has no simple record of whether he actually showed up.",
+          "who": [
+            "Titan",
+            "Forge",
+            "Jarvis"
+          ],
+          "apply": "Mark one important habit each time he does it. If he misses a day, the next one is the priority—don't try to be perfect; just don't miss twice."
+        },
+        {
+          "n": 11,
+          "title": "An accountability partner makes inaction costly now. Knowing someone expects you to show up makes it harder to skip. (ch17)",
+          "when": "He is keeping a workout, a shipping target, or a follow-through promise only to himself, and it is easy to quietly let it slide.",
+          "who": [
+            "Titan",
+            "Forge",
+            "Sienna",
+            "Jarvis"
+          ],
+          "apply": "Tell one person the specific habit for this week (a gym session, a shipped step) and when he will report back."
+        },
+        {
+          "n": 12,
+          "title": "Play to your strengths. Choose work that fits you, then put in the effort to get close to your limits. (ch18)",
+          "when": "He is forcing a side-project path or training approach that fights his nature, or writing himself off because he is not a \"natural.\"",
+          "who": [
+            "Forge",
+            "Sterling",
+            "Titan"
+          ],
+          "apply": "Put the next build or training block where the work comes more naturally to him, then work that edge hard rather than switching fields at the first limit."
+        },
+        {
+          "n": 13,
+          "title": "Stay in the Goldilocks zone, and keep showing up when it gets boring. Peak motivation is work at the edge of your current ability—not too hard, not too easy. Professionals stick to the schedule. (ch19)",
+          "when": "A lift or a build is so easy he's checked out, so hard he's stalled, or the daily practice has stopped feeling new.",
+          "who": [
+            "Titan",
+            "Forge"
+          ],
+          "apply": "Set the next workout or feature just a little beyond what he can already do. When the novelty fades, show up anyway."
+        },
+        {
+          "n": 14,
+          "title": "Review your performance so you can't lie to yourself. Small, measured improvements are what separate good from great. (early ch20)",
+          "when": "He is going by feel on training, shipping, or staying sharp, with no simple way to see if this week is better than last week.",
+          "who": [
+            "Titan",
+            "Forge",
+            "Jarvis",
+            "Sterling"
+          ],
+          "apply": "Pick one simple measure for the week (sessions completed, a shipped step, a lift logged) and compare it to last week."
+        },
+        {
+          "n": 15,
+          "title": "The downside of a good habit is that it can go on autopilot. Don't get too attached to one version of your identity. Progress requires unlearning. (later ch20)",
+          "when": "A lift, a side-project approach, or a way of working at WaterFurnace has become automatic and he's no longer improving, or an old self-image (\"this is just how I work,\" \"I'm not a gym person\") is getting in the way.",
+          "who": [
+            "Titan",
+            "Forge",
+            "Jarvis",
+            "Sterling",
+            "Sienna"
+          ],
+          "apply": "Review whether the current habit is still making him better, not just familiar. If an identity or method has gone stale, edit it and take one new vote for the next version of himself."
+        }
+      ],
+      "quotes": [
+        {
+          "text": "You do not rise to the level of your goals. You fall to the level of your systems.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": null
+        },
+        {
+          "text": "Habits are the compound interest of self-improvement.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": null
+        },
+        {
+          "text": "Every action you take is a vote for the type of person you wish to become.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": null
+        },
+        {
+          "text": "You don't have to. You get to.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "10"
+        },
+        {
+          "text": "When you're in motion, you're planning and strategizing and learning. Those are all good things, but they don't produce a result. Action, on the other hand, is the type of behavior that will deliver an outcome.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "11"
+        },
+        {
+          "text": "When you master habits of preparation, habits of execution become easy.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "12"
+        },
+        {
+          "text": "The greater the friction, the less likely the habit.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "12"
+        },
+        {
+          "text": "When you start a new habit, it should take less than two minutes to do.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "13"
+        },
+        {
+          "text": "The truth is, a habit must be established before it can be improved.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "13"
+        },
+        {
+          "text": "You have to standardize before you can optimize.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "13"
+        },
+        {
+          "text": "The best way to break a bad habit is to make it impossible to do. And the best way to create a good habit is to automate it so you never have to think about it again.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "14"
+        },
+        {
+          "text": "A commitment device is a choice you make in the present that controls your actions in the future.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "14"
+        },
+        {
+          "text": "What gets rewarded, gets repeated. What gets punished, gets avoided.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "15"
+        },
+        {
+          "text": "Never miss twice.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "16"
+        },
+        {
+          "text": "The first mistake is never the one that ruins you. It is the spiral of repeated mistakes that follows. Missing once is an accident. Missing twice is the start of a new habit.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "16"
+        },
+        {
+          "text": "A habit is a lifestyle to be lived, not a finish line to be crossed.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "16"
+        },
+        {
+          "text": "The work that hurts you less than it hurts others is the work you were made to do.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "18"
+        },
+        {
+          "text": "People get so caught up in the fact that they have limits that they rarely exert the effort required to get close to them.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "18"
+        },
+        {
+          "text": "The Goldilocks Rule states that humans experience peak motivation when working on tasks that are right on the edge of their current abilities. Not too hard. Not too easy. Just right.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "19"
+        },
+        {
+          "text": "The greatest threat to success is not failure but boredom. We get bored with habits because they stop delighting us. The outcome becomes expected. And as our habits become ordinary, we start derailing our progress to seek novelty.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "19"
+        },
+        {
+          "text": "Professionals stick to the schedule, amateurs let life get in the way.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "19"
+        },
+        {
+          "text": "There is a surprisingly narrow gap that separates the good performance from the great performance. And that narrow gap is separated by small habits and daily rituals.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "20"
+        },
+        {
+          "text": "Over the long run, however, the real reason you fail to stick with habits is that your self-image gets in the way. This is why you can’t get too attached to one version of your identity. Progress requires unlearning. Becoming the best version of yourself requires you to continuously edit your beliefs, and to upgrade and expand your identity.",
+          "attribution": "From Atomic Habits by James Clear",
+          "chapter": "20"
+        }
+      ],
+      "reflections": [
+        {
+          "id": "atomic-habits-2026-11-16",
+          "bookId": "atomic-habits",
+          "date": "2026-11-16",
+          "chapter": "not-started",
+          "chapterNote": "not started (assigned; The Mom Test was not yet finished)",
+          "progress": "Atomic Habits assigned as book of the week (Mom Test not yet finished;.",
+          "reflection": "none sent (assignment only)",
+          "apply": [],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "atomic-habits-2026-11-25",
+          "bookId": "atomic-habits",
+          "date": "2026-11-25",
+          "chapter": null,
+          "chapterNote": "not reported",
+          "progress": "Post-reset check-in; asked which chapter of Atomic Habits he is on and whether to resume the paused Monday book pick and weekday 11 AM check-ins. No chapter was reported. Exact check-in text: not recoverable.",
+          "reflection": "none recovered (check-in only)",
+          "apply": [],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "atomic-habits-2026-11-30",
+          "bookId": "atomic-habits",
+          "date": "2026-11-30",
+          "chapter": "11",
+          "chapterNote": "10, then 11 (almost done with chapter 11, 11:31 AM ET)",
+          "progress": "Reported he was on chapter 10, then later the same day almost done with chapter 11 (11:31 AM ET).",
+          "reflection": "not recoverable (no sent reflection text available from accessible sources for this date)",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "atomic-habits-2026-12-01",
+          "bookId": "atomic-habits",
+          "date": "2026-12-01",
+          "chapter": "16",
+          "chapterNote": "16 (beginning of chapter 16). Reflection covered chapters 11–15.",
+          "progress": "11:18 AM ET check-in asked which chapter he reached (last report: almost done with ch11, Nov 30). He reported he was at the beginning of chapter 16.",
+          "reflection": "Start of chapter 16, sir. That's a serious clip since yesterday. You've come through \"make it easy\" and into \"make it satisfying.\"\n\n A few things to sit with from chapters 11–15:\n - **Motion versus action.** On the side business, are you still planning the next feature, or is there a small step you could actually ship this week?\n - **The Two-Minute Rule.** \"When you start a new habit, it should take less than two minutes to do.\" Where are you waiting to feel ready for a full workout or a long coding block instead of just starting?\n - **Friction.** What's one thing that makes training or deep work slightly too hard to start, and one distraction that's slightly too easy?\n - **The Cardinal Rule.** \"What gets rewarded, gets repeated.\" When the payoff from the gym or building is far off, what quick win do you give yourself for showing up?",
+          "apply": [
+            "Shrink the start of one workout or coding session to two minutes (shoes on, or the project open) and count that as a win even if you stop there.",
+            "Tonight, set up tomorrow ahead of time, with your gym bag packed or the work already on the screen."
+          ],
+          "quotes": [
+            "When you start a new habit, it should take less than two minutes to do.",
+            "What gets rewarded, gets repeated."
+          ],
+          "source": "chat"
+        },
+        {
+          "id": "atomic-habits-2026-12-02",
+          "bookId": "atomic-habits",
+          "date": "2026-12-02",
+          "chapter": "20",
+          "chapterNote": "20 (middle of chapter 20). Reflection covered chapters 16–20.",
+          "progress": "11:16 AM ET check-in asked which chapter he reached (last report: beginning of ch16, Dec 1). At 11:31 AM ET he reported he was in the middle of chapter 20.",
+          "reflection": "Here's what to sit with from chapters 16 through 20, sir:\n\n - **Never miss twice.** \"Missing once is an accident. Missing twice is the start of a new habit.\" If a workout or coding session slips, what's your plan for the very next one?\n - **The Goldilocks Rule.** You stay motivated when the work sits right at the edge of what you can do. On the side business, is the next step just manageable, or is it so big it's stalling you?\n - **Boredom.** \"The greatest threat to success is not failure but boredom.\" When the gym stops feeling new, will you still show up?\n - **Review.** What's one simple measure you'll check this week, so you can't kid yourself about your training or what you've shipped?",
+          "apply": [
+            "Each time you train or do a short build session, mark it on a calendar.",
+            "If you miss a day, don't try to make it up. Just don't miss the next one."
+          ],
+          "quotes": [
+            "Missing once is an accident. Missing twice is the start of a new habit.",
+            "The greatest threat to success is not failure but boredom."
+          ],
+          "source": "chat"
+        },
+        {
+          "id": "atomic-habits-2026-12-03",
+          "bookId": "atomic-habits",
+          "date": "2026-12-03",
+          "chapter": "finished",
+          "chapterNote": "finished. Recap covered the whole book.",
+          "progress": "11:19 AM ET check-in asked which chapter he reached (last report: middle of ch20, Dec 2). Exact check-in text: not recoverable. He confirmed he had finished. He later rated it 7.5/10.",
+          "reflection": "Atomic Habits, done and rated 7.5. The short version:\n\n - You fall to the level of your systems, not your goals. Small habits compound.\n - Every action is a vote for the person you want to become.\n - Make the good habit obvious, attractive, easy, and satisfying. Start so small you can't skip it, and never miss twice.\n - Stay at the edge of your ability, and keep going when it gets boring.\n - Don't get stuck on one version of yourself. Review often and update as you grow.",
+          "apply": [
+            "Mark each gym session, and if you miss one, just don't miss the next.",
+            "On the side business, ship one manageable next step this week instead of waiting for a perfect plan."
+          ],
+          "quotes": [
+            "none (the recap as sent did not use quotation marks)"
+          ],
+          "source": "chat"
+        }
+      ]
+    },
+    {
+      "title": "The Mom Test",
+      "author": "Rob Fitzpatrick",
+      "duration": "3h50m",
+      "narrator": null,
+      "category": null,
+      "spotifyUrl": "https://open.spotify.com/show/2CtSEuimVcVKfLzOin8gRZ",
+      "status": "finished",
+      "queueOrder": null,
+      "assigned": null,
+      "started": "2026-11-09",
+      "finished": "2026-11-20",
+      "rating": {
+        "value": null,
+        "scale": 10,
+        "pending": true
+      },
+      "id": "the-mom-test",
+      "progress": [
+        {
+          "date": "2026-11-20",
+          "time": null,
+          "chapter": null,
+          "chapterNote": null,
+          "text": "back to listening to The Mom Test (no chapter reported; ch7 end + ch8 left)",
+          "kind": "event"
+        },
+        {
+          "date": "2026-11-20",
+          "time": null,
+          "chapter": "finished",
+          "chapterNote": "finished",
+          "text": "finished The Mom Test",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-11-11",
+          "time": null,
+          "chapter": "7",
+          "chapterNote": "7 min left in chapter 7",
+          "text": "7 min left in chapter 7 of The Mom Test",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-11-10",
+          "time": null,
+          "chapter": "6",
+          "chapterNote": "chapter 6",
+          "text": "read to chapter 6 of The Mom Test",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-11-09",
+          "time": null,
+          "chapter": null,
+          "chapterNote": null,
+          "text": "The Mom Test assigned as book of the week",
+          "kind": "event"
+        },
+        {
+          "date": "2026-11-09",
+          "time": null,
+          "chapter": "2",
+          "chapterNote": "almost done with chapter 2",
+          "text": "almost done with chapter 2 of The Mom Test",
+          "kind": "chapter"
+        }
+      ],
+      "points": [
+        {
+          "n": 1,
+          "title": "Ask about their life and what they actually did in the past, not their opinion of your idea.",
+          "when": "Kaelen is validating a side project, talking to a potential customer, or someone is giving feedback on an idea.",
+          "who": [
+            "Sterling",
+            "Forge"
+          ],
+          "apply": "Before building more of Sports Hub, King Maker, the grandpa rental site, or another app, ask what they already do today when that problem comes up, not whether the idea sounds good."
+        },
+        {
+          "n": 2,
+          "title": "Compliments, fluff, and hypotheticals are bad data. Commitment (time, reputation, money) is real data.",
+          "when": "Someone says they would use, buy, or love an idea, or offers praise without a next step.",
+          "who": [
+            "Sterling",
+            "Forge"
+          ],
+          "apply": "If a friend or possible user says they would definitely use it, ask for a next step: a follow-up time, an intro, or a trial of a rough version. Praise alone is not a green light to build."
+        },
+        {
+          "n": 3,
+          "title": "Pick a narrow segment (who plus where), and run conversations as a process: prep, notes, review.",
+          "when": "He is choosing who to talk to about a product, or running customer conversations.",
+          "who": [
+            "Sterling",
+            "Forge"
+          ],
+          "apply": "Name a specific person-type and place before the next set of talks. After each one, write what you learned and what is still unproven."
+        },
+        {
+          "n": 4,
+          "title": "Have three real conversations before building a side project.",
+          "when": "He wants to start building a new app, sports-hub feature, or other side project.",
+          "who": [
+            "Forge",
+            "Sterling"
+          ],
+          "apply": "Hold new build work on a fresh idea until three conversations about real past behavior are done."
+        },
+        {
+          "n": 5,
+          "title": "At work, ask \"walk me through the last time that broke\" instead of asking whether a fix would help.",
+          "when": "Troubleshooting or gathering requirements at WaterFurnace, or diagnosing a process problem.",
+          "who": [
+            "Jarvis",
+            "Forge"
+          ],
+          "apply": "In a requirements or incident conversation, ask for the last concrete failure and what they did, not \"would this solution help?\""
+        }
+      ],
+      "quotes": [
+        {
+          "text": "The Mom Test: 1. Talk about their life instead of your idea 2. Ask about specifics in the past instead of generics or opinions about the future 3. Talk less and listen more.",
+          "attribution": "From The Mom Test by Rob Fitzpatrick",
+          "chapter": null
+        },
+        {
+          "text": "It boils down to this: you aren't allowed to tell them what their problem is, and in return, they aren't allowed to tell you what to build. They own the problem, you own the solution.",
+          "attribution": "From The Mom Test by Rob Fitzpatrick",
+          "chapter": null
+        },
+        {
+          "text": "The world's most deadly fluff is: 'I would definitely buy that.'",
+          "attribution": "From The Mom Test by Rob Fitzpatrick",
+          "chapter": null
+        }
+      ],
+      "reflections": [
+        {
+          "id": "the-mom-test-2026-11-09",
+          "bookId": "the-mom-test",
+          "date": "2026-11-09",
+          "chapter": "2",
+          "chapterNote": "2 (almost done)",
+          "progress": "Assigned as book of the week. Almost done with chapter 2.",
+          "reflection": "not recoverable (weekday check-in likely sent; exact message text not available from accessible sources)",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-mom-test-2026-11-10",
+          "bookId": "the-mom-test",
+          "date": "2026-11-10",
+          "chapter": "6",
+          "chapterNote": "6",
+          "progress": "Read to chapter 6.",
+          "reflection": "not recoverable",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-mom-test-2026-11-11",
+          "bookId": "the-mom-test",
+          "date": "2026-11-11",
+          "chapter": "7",
+          "chapterNote": "7 (7 minutes left)",
+          "progress": "7 minutes left in chapter 7 of The Mom Test;.",
+          "reflection": "not recoverable",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-mom-test-2026-11-20",
+          "bookId": "the-mom-test",
+          "date": "2026-11-20",
+          "chapter": "finished",
+          "chapterNote": "finished (had ch7 end + ch8 left when he returned to it)",
+          "progress": "Back to listening to The Mom Test (no chapter reported; ch7 end + ch8 left). Finished The Mom Test the same day. Rating pending.",
+          "reflection": "not recoverable (reading log records that a recap was sent Nov 20; exact message text not available from accessible sources)",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        }
+      ]
+    },
+    {
+      "title": "Co-Intelligence: Living and Working with AI",
+      "author": "Ethan Mollick",
+      "duration": "4h38m",
+      "narrator": null,
+      "category": null,
+      "spotifyUrl": null,
+      "status": "finished",
+      "queueOrder": null,
+      "assigned": null,
+      "started": "2026-11-02",
+      "finished": "2026-11-06",
+      "rating": {
+        "value": null,
+        "scale": 10,
+        "pending": true
+      },
+      "id": "co-intelligence",
+      "progress": [
+        {
+          "date": "2026-11-06",
+          "time": null,
+          "chapter": "finished",
+          "chapterNote": "finished",
+          "text": "finished Co-Intelligence",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-11-05",
+          "time": null,
+          "chapter": "7",
+          "chapterNote": "just about done with chapter 7",
+          "text": "just about done with chapter 7",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-11-02",
+          "time": null,
+          "chapter": null,
+          "chapterNote": null,
+          "text": "Co-Intelligence assigned as book of the week",
+          "kind": "event"
+        },
+        {
+          "date": "2026-11-02",
+          "time": null,
+          "chapter": "2",
+          "chapterNote": "3 minutes left in chapter 2",
+          "text": "3 minutes left in chapter 2",
+          "kind": "chapter"
+        }
+      ],
+      "points": [],
+      "quotes": [],
+      "reflections": [
+        {
+          "id": "co-intelligence-2026-11-02",
+          "bookId": "co-intelligence",
+          "date": "2026-11-02",
+          "chapter": "2",
+          "chapterNote": "2 (3 minutes left in chapter 2)",
+          "progress": "Assigned as book of the week. 3 minutes left in chapter 2.",
+          "reflection": "not recoverable (weekday check-in likely sent; exact message text not available from accessible sources)",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "co-intelligence-2026-11-05",
+          "bookId": "co-intelligence",
+          "date": "2026-11-05",
+          "chapter": "7",
+          "chapterNote": "7 (just about done)",
+          "progress": "Just about done with chapter 7.",
+          "reflection": "not recoverable",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "co-intelligence-2026-11-06",
+          "bookId": "co-intelligence",
+          "date": "2026-11-06",
+          "chapter": "finished",
+          "chapterNote": "finished",
+          "progress": "Finished Co-Intelligence. Rating pending.",
+          "reflection": "not recoverable (reading log records that a recap was sent Nov 6; exact message text not available from accessible sources)",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        }
+      ]
+    },
+    {
+      "title": "The E-Myth Revisited",
+      "author": "Michael E. Gerber",
+      "duration": "8h05m",
+      "narrator": null,
+      "category": null,
+      "spotifyUrl": null,
+      "status": "finished",
+      "queueOrder": null,
+      "assigned": null,
+      "started": "2026-10-19",
+      "finished": "2026-10-30",
+      "rating": {
+        "value": null,
+        "scale": 10,
+        "pending": true
+      },
+      "id": "the-e-myth-revisited",
+      "progress": [
+        {
+          "date": "2026-10-30",
+          "time": null,
+          "chapter": "finished",
+          "chapterNote": "finished",
+          "text": "finished The E-Myth Revisited",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-10-29",
+          "time": null,
+          "chapter": "18",
+          "chapterNote": "halfway through chapter 18",
+          "text": "halfway through chapter 18",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-10-28",
+          "time": null,
+          "chapter": "17",
+          "chapterNote": "just started chapter 17",
+          "text": "just started chapter 17",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-10-27",
+          "time": null,
+          "chapter": "14",
+          "chapterNote": "almost done with chapter 14",
+          "text": "almost done with chapter 14",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-10-26",
+          "time": null,
+          "chapter": "13",
+          "chapterNote": "beginning of chapter 13",
+          "text": "beginning of chapter 13",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-10-23",
+          "time": null,
+          "chapter": "10",
+          "chapterNote": "beginning of chapter 10",
+          "text": "beginning of chapter 10",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-10-22",
+          "time": null,
+          "chapter": "9",
+          "chapterNote": "a little into chapter 9",
+          "text": "a little into chapter 9",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-10-21",
+          "time": null,
+          "chapter": "7",
+          "chapterNote": "5 minutes into chapter 7",
+          "text": "5 minutes into chapter 7",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-10-20",
+          "time": null,
+          "chapter": "4",
+          "chapterNote": "nearly done with chapter 4",
+          "text": "nearly done with chapter 4",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-10-19",
+          "time": "6:58 AM",
+          "chapter": null,
+          "chapterNote": null,
+          "text": "Kaelen started The E-Myth Revisited.",
+          "kind": "chapter"
+        },
+        {
+          "date": "2026-10-19",
+          "time": null,
+          "chapter": "3",
+          "chapterNote": "beginning of chapter 3",
+          "text": "beginning of chapter 3",
+          "kind": "chapter"
+        }
+      ],
+      "points": [],
+      "quotes": [],
+      "reflections": [
+        {
+          "id": "the-e-myth-revisited-2026-10-19",
+          "bookId": "the-e-myth-revisited",
+          "date": "2026-10-19",
+          "chapter": "3",
+          "chapterNote": "3 (beginning of chapter 3)",
+          "progress": "Started the book (logged 6:58 AM ET). Beginning of chapter 3.",
+          "reflection": "not recoverable (weekday check-in likely sent; exact message text not available from accessible sources)",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-e-myth-revisited-2026-10-20",
+          "bookId": "the-e-myth-revisited",
+          "date": "2026-10-20",
+          "chapter": "4",
+          "chapterNote": "4 (nearly done)",
+          "progress": "Nearly done with chapter 4.",
+          "reflection": "not recoverable",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-e-myth-revisited-2026-10-21",
+          "bookId": "the-e-myth-revisited",
+          "date": "2026-10-21",
+          "chapter": "7",
+          "chapterNote": "7 (5 minutes into chapter 7)",
+          "progress": "5 minutes into chapter 7.",
+          "reflection": "not recoverable",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-e-myth-revisited-2026-10-22",
+          "bookId": "the-e-myth-revisited",
+          "date": "2026-10-22",
+          "chapter": "9",
+          "chapterNote": "9 (a little into chapter 9)",
+          "progress": "A little into chapter 9.",
+          "reflection": "not recoverable",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-e-myth-revisited-2026-10-23",
+          "bookId": "the-e-myth-revisited",
+          "date": "2026-10-23",
+          "chapter": "10",
+          "chapterNote": "10 (beginning of chapter 10)",
+          "progress": "Beginning of chapter 10.",
+          "reflection": "not recoverable",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-e-myth-revisited-2026-10-26",
+          "bookId": "the-e-myth-revisited",
+          "date": "2026-10-26",
+          "chapter": "13",
+          "chapterNote": "13 (beginning of chapter 13)",
+          "progress": "Beginning of chapter 13.",
+          "reflection": "not recoverable",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-e-myth-revisited-2026-10-27",
+          "bookId": "the-e-myth-revisited",
+          "date": "2026-10-27",
+          "chapter": "14",
+          "chapterNote": "14 (almost done)",
+          "progress": "Almost done with chapter 14.",
+          "reflection": "not recoverable",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-e-myth-revisited-2026-10-28",
+          "bookId": "the-e-myth-revisited",
+          "date": "2026-10-28",
+          "chapter": "17",
+          "chapterNote": "17 (just started)",
+          "progress": "Just started chapter 17.",
+          "reflection": "not recoverable",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-e-myth-revisited-2026-10-29",
+          "bookId": "the-e-myth-revisited",
+          "date": "2026-10-29",
+          "chapter": "18",
+          "chapterNote": "18 (halfway)",
+          "progress": "Halfway through chapter 18.",
+          "reflection": "not recoverable",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        },
+        {
+          "id": "the-e-myth-revisited-2026-10-30",
+          "bookId": "the-e-myth-revisited",
+          "date": "2026-10-30",
+          "chapter": "finished",
+          "chapterNote": "finished",
+          "progress": "Finished The E-Myth Revisited. Rating pending.",
+          "reflection": "not recoverable (reading log records that a recap was sent Oct 30; exact message text not available from accessible sources)",
+          "apply": [
+            "not recoverable"
+          ],
+          "quotes": [],
+          "source": "chat"
+        }
+      ]
+    },
+    {
+      "title": "Built to Sell",
+      "author": "John Warrillow",
+      "duration": "4h24m",
+      "narrator": "Erik Synnestvedt",
+      "category": "work skills",
+      "spotifyUrl": "https://open.spotify.com/show/2ei2X1bLeeI4XQQ8s0jgIX",
+      "status": "bench",
+      "queueOrder": null,
+      "assigned": null,
+      "started": null,
+      "finished": null,
+      "rating": {
+        "value": null,
+        "scale": 10,
+        "pending": false
+      },
+      "id": "built-to-sell",
+      "progress": [],
+      "points": [],
+      "quotes": [],
+      "reflections": []
+    },
+    {
+      "title": "Rework",
+      "author": "Jason Fried & David Heinemeier Hansson",
+      "duration": "2h50m",
+      "narrator": "Mike Chamberlain",
+      "category": "work skills",
+      "spotifyUrl": "https://open.spotify.com/show/1CIqMXOjqpF773oyp0BqUh",
+      "status": "bench",
+      "queueOrder": null,
+      "assigned": null,
+      "started": null,
+      "finished": null,
+      "rating": {
+        "value": null,
+        "scale": 10,
+        "pending": false
+      },
+      "id": "rework",
+      "progress": [],
+      "points": [],
+      "quotes": [],
+      "reflections": []
+    },
+    {
+      "title": "The First Minute",
+      "author": "Chris Fenning",
+      "duration": "3h14m",
+      "narrator": "Chris Fenning",
+      "category": "relationships/communication",
+      "spotifyUrl": "https://open.spotify.com/show/0LYw5k17MWve6qGkGr1TUl",
+      "status": "bench",
+      "queueOrder": null,
+      "assigned": null,
+      "started": null,
+      "finished": null,
+      "rating": {
+        "value": null,
+        "scale": 10,
+        "pending": false
+      },
+      "id": "the-first-minute",
+      "progress": [],
+      "points": [],
+      "quotes": [],
+      "reflections": []
+    }
+  ]
+}
