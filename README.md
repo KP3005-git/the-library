@@ -1,21 +1,24 @@
 # The Library
 
-The Library is an installable, offline-first reading app for Kaelen's audiobooks, notes, quotes, and reflections. It will be a vanilla PWA, like [Habit Tracker](https://github.com/KP3005-git/habit-tracker), once the later phases land.
+The Library is an installable, offline-first reading app for Kaelen's audiobooks, notes, quotes, and reflections. It uses vanilla HTML, CSS, and JavaScript.
 
 This repo is public. It is **not published** to GitHub Pages yet. Do not enable Pages or deploy until Kaelen explicitly says to push it live.
 
 ## Status
 
-Phase 1 is the migration parser. There is no UI yet. A sanitized `data/catalog.json` is built from a private snapshot of Page's markdown (never from Page's live store, and never committed as raw markdown).
+Phase 2 adds the PWA shell and the Now screen. It shows the current audiobook, listening state, daily quote, and latest update. Up Next and Shelf are placeholders. The service worker caches the shell and catalog for offline use after the first load.
+
+A sanitized `data/catalog.json` comes from a private snapshot of Page's Markdown. The raw snapshot stays outside this repo.
 
 ## Local use
 
 Node.js 22 or newer:
 
 ```sh
-npm test
-npm run build
+npm run dev
 ```
+
+Open [http://127.0.0.1:4173/the-library/](http://127.0.0.1:4173/the-library/). The dev command runs the privacy check, builds into `dist/`, and starts the local server. Use `npm start` to serve a previous build and `npm test` to run the unit tests.
 
 To rebuild the catalog from a local snapshot (Forge/Codex only, after Page drops an updated copy):
 
