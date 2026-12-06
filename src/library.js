@@ -8,8 +8,9 @@ function formatDuration(minutes) {
   return `${Math.floor(minutes / 60)}h ${String(minutes % 60).padStart(2, '0')}m`;
 }
 
-function upcomingRow({ title, author, duration, narrator, category }) {
+function upcomingRow({ id, title, author, duration, narrator, category }) {
   return {
+    id,
     title,
     author,
     duration: formatDuration(durationMinutes(duration)),
@@ -26,6 +27,7 @@ export function buildLibrary({ books }) {
   const finishedBooks = books.filter(({ status }) => status === 'finished')
     .sort((a, b) => (b.finished ?? '').localeCompare(a.finished ?? ''));
   const finished = finishedBooks.map((book) => ({
+    id: book.id,
     title: book.title,
     author: book.author,
     duration: formatDuration(durationMinutes(book.duration)),

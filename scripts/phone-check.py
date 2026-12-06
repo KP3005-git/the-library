@@ -1,6 +1,7 @@
 """Check the built app at phone width and optionally capture screenshots."""
 
 import argparse
+import re
 from pathlib import Path
 
 from playwright.sync_api import expect, sync_playwright
@@ -67,6 +68,39 @@ def check_shelf(page):
     check_width(page)
 
 
+def check_book(page, title):
+    detail = page.get_by_role("region", name="Book detail")
+    expect(detail.get_by_role("heading", name=title, exact=True)).to_be_visible()
+    expect(page.locator(".tabs [aria-current]")).to_have_count(0)
+    back = detail.get_by_role("link", name="Back")
+    assert back.bounding_box()["height"] >= 44
+    check_width(page)
+    return detail
+
+
+def check_atomic_habits(page):
+    detail = check_book(page, "Atomic Habits")
+    rating = detail.get_by_text("7.5/10", exact=True)
+    expect(rating).to_be_visible()
+    assert rating.evaluate("""element => {
+        const swatch = document.createElement('span');
+        swatch.style.color = 'var(--gold)';
+        element.append(swatch);
+        const matches = getComputedStyle(element).color === getComputedStyle(swatch).color;
+        swatch.remove();
+        return matches;
+    }""")
+    points = detail.get_by_role("region", name="Key points")
+    expect(points.get_by_role("listitem")).to_have_count(15)
+    expect(points.get_by_role("heading", name=re.compile("level of your systems"))).to_be_visible()
+    expect(points.get_by_text("Who Titan, Forge, Sterling, Jarvis", exact=True)).to_be_visible()
+    expect(points.get_by_text(re.compile("^Apply For lifting"))).to_be_visible()
+    quotes = detail.get_by_role("region", name="Credited quotes")
+    expect(quotes.get_by_role("listitem")).to_have_count(23)
+    expect(quotes.get_by_text("From Atomic Habits by James Clear", exact=True).first).to_be_visible()
+    return detail
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--chrome", help="Path to a local Chrome executable")
@@ -100,7 +134,42 @@ def main():
         capture(page, "up-next-390.png")
         check_shelf(page)
         capture(page, "shelf-390.png")
+        page.get_by_role("link", name="Atomic Habits", exact=True).click()
+        detail = check_atomic_habits(page)
+        capture(page, "atomic-habits-390.png")
+        detail.get_by_role("link", name="Back").click()
+        expect(page.get_by_role("heading", name="Shelf", exact=True)).to_be_visible()
+        expect(page.get_by_role("link", name="Shelf", exact=True)).to_have_attribute("aria-current", "page")
+
+        page.goto(URL + "#book/the-e-myth-revisited")
+        detail = check_book(page, "The E-Myth Revisited")
+        reflections = detail.get_by_role("region", name="Reflections")
+        expect(reflections.get_by_role("listitem")).to_have_count(11)
+        expect(reflections.get_by_role("listitem").first).to_be_visible()
+        expect(detail.get_by_text("No notes yet.", exact=True)).to_be_visible()
+        expect(detail.get_by_text("No quotes yet.", exact=True)).to_be_visible()
+        expect(detail.get_by_text("Rating pending", exact=True)).to_be_visible()
+        capture(page, "e-myth-390.png")
+
+        check_up_next(page)
+        page.get_by_role("link", name="$100M Offers", exact=True).click()
+        detail = check_book(page, "$100M Offers")
+        for message in ("No notes yet.", "No quotes yet.", "No progress recorded yet.", "No reflections yet."):
+            expect(detail.get_by_text(message, exact=True)).to_be_visible()
+        expect(detail.get_by_role("link", name="Open in Spotify")).to_be_visible()
+        expect(detail.locator(".detail-rating")).to_have_count(0)
+        capture(page, "empty-state-390.png")
+        detail.get_by_role("link", name="Back").click()
+        expect(page.get_by_role("heading", name="Up Next", exact=True)).to_be_visible()
+        page.get_by_role("link", name="Built to Sell", exact=True).click()
+        check_book(page, "Built to Sell")
+
         page.get_by_role("link", name="Now", exact=True).click()
+        page.get_by_role("link", name="How to Win Friends and Influence People", exact=True).click()
+        detail = check_book(page, "How to Win Friends and Influence People")
+        expect(detail.get_by_text(re.compile("^none sent"))).to_be_visible()
+        expect(detail.get_by_role("link", name="Back")).to_have_attribute("href", "#now")
+        detail.get_by_role("link", name="Back").click()
 
         page.wait_for_function("navigator.serviceWorker.controller !== null")
         assert page.evaluate("(async () => (await navigator.serviceWorker.ready).scope)()") == URL
@@ -113,6 +182,16 @@ def main():
         capture(page, "now-offline-390.png")
         check_up_next(page)
         check_shelf(page)
+
+        page.goto(URL + "#book/atomic-habits")
+        response = page.reload()
+        assert response and response.from_service_worker, "The offline book reload missed the service worker."
+        detail = check_atomic_habits(page)
+        expect(detail.get_by_role("link", name="Back")).to_have_attribute("href", "#shelf")
+
+        page.goto(URL + "#book/unknown")
+        detail = check_book(page, "Book not found")
+        expect(detail.get_by_role("link", name="Back")).to_have_attribute("href", "#now")
         browser.close()
 
     print("390px layout, navigation and offline reload passed.")

@@ -1,3 +1,5 @@
+import { backHashFor, buildBook, parseBookHash } from './book.js';
+import { renderBook } from './book-view.js';
 import { buildLibrary } from './library.js';
 import { renderLibrary } from './library-view.js';
 import { buildNow, formatDay, localDay } from './now.js';
@@ -14,13 +16,33 @@ function setDate(id, date) {
 setDate('today', day);
 
 const tabs = [...document.querySelectorAll('.tabs a')];
-function showSection() {
-  const active = tabs.find((tab) => tab.hash === location.hash) ?? tabs[0];
+const detail = element('book-detail');
+const detailContent = element('book-detail-content');
+let catalog;
+let previousTab;
+
+function showSection(event) {
+  const id = parseBookHash(location.hash);
+  const active = id === null ? tabs.find((tab) => tab.hash === location.hash) ?? tabs[0] : null;
   for (const tab of tabs) {
     element(tab.hash.slice(1)).hidden = tab !== active;
     if (tab === active) tab.setAttribute('aria-current', 'page');
     else tab.removeAttribute('aria-current');
   }
+  detail.hidden = id === null;
+
+  if (active) {
+    previousTab = active.hash;
+    if (event && parseBookHash(new URL(event.oldURL).hash) !== null) active.focus();
+  } else {
+    const book = catalog ? buildBook(catalog, id) : null;
+    element('book-back').href = backHashFor(book, previousTab);
+    if (catalog) {
+      renderBook(detailContent, book);
+      detailContent.querySelector('h1').focus({ preventScroll: true });
+    }
+  }
+  if (event) window.scrollTo(0, 0);
 }
 
 window.addEventListener('hashchange', showSection);
@@ -35,6 +57,7 @@ function renderNow(catalog) {
 
   const { book, listening, quote, update } = model;
   element('book-title').textContent = book.title;
+  element('book-title').href = `#book/${book.id}`;
   element('book-author').textContent = book.author;
   element('book-duration').textContent = book.duration || '—';
   element('book-narrator').textContent = book.narrator || '—';
@@ -66,14 +89,15 @@ function renderNow(catalog) {
 async function openCatalog() {
   const response = await fetch('./data/catalog.json');
   if (!response.ok) throw new Error(`Catalog request failed (${response.status})`);
-  const catalog = await response.json();
+  catalog = await response.json();
   renderLibrary(buildLibrary(catalog));
   renderNow(catalog);
+  showSection();
 }
 
 openCatalog().catch((error) => {
   console.error(error);
-  for (const id of ['status', 'up-next-status', 'shelf-status']) {
+  for (const id of ['status', 'up-next-status', 'shelf-status', 'book-detail-status']) {
     element(id).textContent = 'The catalog could not be opened. Try reloading the page.';
   }
 });

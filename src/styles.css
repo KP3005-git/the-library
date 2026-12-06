@@ -115,7 +115,7 @@ h1 {
 .quote-panel {
   margin-top: 20px;
   padding: 14px 17px 15px;
-  border-top: 2px solid var(--gold);
+  border-top: 2px solid var(--spine);
   background: #efe3d1;
 }
 blockquote { margin-top: 6px; font: italic 1.24rem/1.35 var(--serif); overflow-wrap: anywhere; }
@@ -183,3 +183,77 @@ figcaption { margin-top: 8px; color: var(--muted); font-size: 0.83rem; }
 .row-counts { border-top: 1px solid var(--rule); padding-top: 5px; }
 .rating { color: var(--gold); }
 .rating-pending { color: var(--muted); }
+
+.current-book-link, .library-row {
+  color: inherit;
+  text-decoration: none;
+}
+
+.current-book-link {
+  display: block;
+  min-height: 44px;
+}
+
+.library-row { display: block; }
+.current-book-link, .row-title { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 0.15em; }
+.current-book-link:hover, .library-row:hover .row-title { text-decoration-color: var(--spine); }
+
+.book-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 12px;
+  margin-bottom: 12px;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  color: var(--spine);
+  font-weight: 650;
+  text-decoration: none;
+}
+.book-back:hover { border-color: var(--spine); }
+
+#book-detail { overflow-wrap: anywhere; }
+#book-detail h1 { margin-top: 0; }
+#book-detail .topic-tag { text-transform: capitalize; }
+
+.detail-rating {
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.detail-rating .rating {
+  margin-inline-start: 5px;
+  font: 700 1.4rem/1 var(--serif);
+}
+
+.detail-section { margin-top: 26px; }
+.detail-section h2 {
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--spine);
+  font: 600 1.45rem/1.2 var(--serif);
+}
+.detail-empty { margin-top: 8px; color: var(--muted); font-size: 0.9rem; }
+.detail-list {
+  margin: 0;
+  padding: 0;
+}
+ul.detail-list { list-style: none; }
+ol.detail-list { padding-inline-start: 1.65rem; }
+.detail-list > li { padding-block: 13px; border-bottom: 1px solid var(--rule); }
+.detail-list > li::marker { color: var(--spine); font-weight: 750; }
+.detail-list h3 { margin: 0; font: 600 1.15rem/1.3 var(--serif); }
+.detail-list blockquote { margin-top: 0; }
+.detail-line { margin-top: 6px; }
+.detail-line strong { color: var(--spine); font-size: 0.84rem; }
+.entry-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 3px 10px;
+  margin-bottom: 5px;
+  color: var(--muted);
+  font-size: 0.81rem;
+}
+.entry-header strong { color: var(--ink); }
+.progress-event { color: var(--muted); font-size: 0.9rem; }

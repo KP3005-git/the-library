@@ -18,6 +18,13 @@ describe('sanitizeText', () => {
     assert.equal(findBlocked(apply).length, 0);
   });
 
+  it('keeps the queue event without the swap commentary', () => {
+    assert.equal(
+      sanitizeText('swapped Die With Zero for How to Win Friends and Influence People (re-verified on Spotify Dec 4). Die With Zero returned to the top of the queue.'),
+      'Die With Zero returned to the top of the queue.',
+    );
+  });
+
   it('strips Recap sent, asked again, store paths, and hours language', () => {
     const cleaned = sanitizeText(
       'Finished The Mom Test. Rating pending (asked Oct 30; asked again Nov 5). Recap sent Oct 30. Path /cursor/stores/store-8c0902db-6f64-4dac-a26f-ac19f769fa9a/book-notes/ and 15/15h used after hours reset Nov 19; hit Spotify audiobook hour limit mid-listen.',
