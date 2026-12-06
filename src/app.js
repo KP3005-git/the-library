@@ -1,3 +1,5 @@
+import { buildLibrary } from './library.js';
+import { renderLibrary } from './library-view.js';
 import { buildNow, formatDay, localDay } from './now.js';
 
 const element = (id) => document.getElementById(id);
@@ -24,10 +26,8 @@ function showSection() {
 window.addEventListener('hashchange', showSection);
 showSection();
 
-async function renderNow() {
-  const response = await fetch('./data/catalog.json');
-  if (!response.ok) throw new Error(`Catalog request failed (${response.status})`);
-  const model = buildNow(await response.json(), day);
+function renderNow(catalog) {
+  const model = buildNow(catalog, day);
   if (!model) {
     element('status').textContent = 'There is no current audiobook.';
     return;
@@ -63,9 +63,19 @@ async function renderNow() {
   element('status').hidden = true;
 }
 
-renderNow().catch((error) => {
+async function openCatalog() {
+  const response = await fetch('./data/catalog.json');
+  if (!response.ok) throw new Error(`Catalog request failed (${response.status})`);
+  const catalog = await response.json();
+  renderLibrary(buildLibrary(catalog));
+  renderNow(catalog);
+}
+
+openCatalog().catch((error) => {
   console.error(error);
-  element('status').textContent = 'The catalog could not be opened. Try reloading the page.';
+  for (const id of ['status', 'up-next-status', 'shelf-status']) {
+    element(id).textContent = 'The catalog could not be opened. Try reloading the page.';
+  }
 });
 
 if ('serviceWorker' in navigator) {

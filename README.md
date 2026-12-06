@@ -6,7 +6,7 @@ This repo is public. It is **not published** to GitHub Pages yet. Do not enable 
 
 ## Status
 
-Phase 2 adds the PWA shell and the Now screen. It shows the current audiobook, listening state, daily quote, and latest update. Up Next and Shelf are placeholders. The service worker caches the shell and catalog for offline use after the first load.
+Now shows the current audiobook, listening state, daily quote, and latest update. Up Next shows the numbered queue and future picks. Shelf lists finished books with ratings, notes and reflection counts, and reading stats. The service worker caches the shell and catalog for offline use after the first load.
 
 A sanitized `data/catalog.json` comes from a private snapshot of Page's Markdown. The raw snapshot stays outside this repo.
 
