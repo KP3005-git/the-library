@@ -64,7 +64,7 @@ h1, h2, p, dl, dd, figure, blockquote { margin: 0; }
   flex-wrap: wrap;
   align-items: center;
   gap: 10px;
-  padding-bottom: 14px;
+  padding: 13px 15px;
   border-bottom: 3px double var(--rule);
 }
 
@@ -153,7 +153,7 @@ h1 {
 }
 blockquote { margin-top: 6px; font: italic 1.24rem/1.35 var(--serif); overflow-wrap: anywhere; }
 figcaption { margin-top: 8px; color: var(--muted); font-size: 0.83rem; }
-.update { margin-top: 20px; border-top: 1px solid var(--rule); padding-top: 12px; }
+.update { margin-top: 20px; border-top: 1px solid var(--rule); padding: 13px 15px; }
 .update-header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px; }
 .update p { margin-top: 6px; overflow-wrap: anywhere; }
 
@@ -260,7 +260,7 @@ figcaption { margin-top: 8px; color: var(--muted); font-size: 0.83rem; }
   font: 700 1.4rem/1 var(--serif);
 }
 
-.detail-section { margin-top: 26px; }
+.detail-section { margin-top: 26px; padding: 13px 15px; }
 .detail-section h2 {
   padding-bottom: 6px;
   border-bottom: 1px solid var(--spine);
@@ -308,17 +308,16 @@ body::before {
 :root {
   --glass-cream: rgba(255, 248, 235, .68);
   --glass-amber: rgba(255, 238, 212, .67);
-  --glass-rose: rgba(128, 41, 67, .22);
+  --glass-burgundy: rgba(114, 42, 60, .88);
   --glass-rim: rgba(255, 253, 244, .88);
   --glass-shadow:
     0 6px 18px rgba(106, 48, 32, .14),
     inset 1px 1px 0 var(--glass-rim),
     inset -1px -1px 0 rgba(125, 67, 46, .16);
   --glass-frost: blur(13px) saturate(115%);
-  --active-tab-ink: #421628;
 }
 
-.masthead, .tabs, .tabs a, .book, .quote-panel, .update,
+.masthead, .tabs, .tabs a, .book-back, .book, .quote-panel, .update,
 .library-row, .shelf-stats, .detail-section, .notice, dialog {
   background-color: var(--surface-fill, var(--glass-cream, var(--surface-paper, var(--page))));
   border-color: var(--glass-rim);
@@ -331,17 +330,16 @@ body::before {
 .masthead, .tabs, .update, .detail-section { --surface-paper: var(--paper); }
 .masthead, .tabs { --surface-frost: var(--glass-chrome-frost, blur(10px) saturate(115%)); }
 
-.tabs a, .quote-panel, .shelf-stats {
+.tabs a, .book-back, .quote-panel, .shelf-stats {
   --surface-fill: var(--glass-amber, #efe3d1);
 }
 
 /* Tabs share the nav's frost while retaining their own tint and rim. */
 .tabs a { --surface-frost: none; }
 .tabs a[aria-current] {
-  --surface-fill: var(--glass-rose, var(--spine));
-  background-color: var(--surface-fill);
-  border-color: var(--glass-rim, var(--spine));
-  color: var(--active-tab-ink, var(--page));
+  --surface-fill: var(--glass-burgundy, var(--spine));
+  border-radius: 999px;
+  color: var(--page);
 }
 
 .book, .library-row { border-inline-start-color: var(--spine); }
@@ -351,7 +349,7 @@ body::before {
   :root {
     --glass-cream: rgba(255, 248, 235, .94);
     --glass-amber: rgba(255, 238, 212, .94);
-    --glass-rose: rgba(255, 218, 224, .94);
+    --glass-burgundy: var(--spine);
     --glass-rim: var(--spine);
     --glass-shadow: 0 6px 18px rgba(106, 48, 32, .14), inset 0 0 0 1px var(--glass-rim);
   }
@@ -361,8 +359,7 @@ body::before {
   :root {
     --glass-cream: initial;
     --glass-amber: initial;
-    --glass-rose: initial;
-    --active-tab-ink: initial;
+    --glass-burgundy: initial;
   }
   body::before { display: none; }
 }
@@ -371,16 +368,15 @@ body::before {
   :root {
     --glass-cream: initial;
     --glass-amber: initial;
-    --glass-rose: initial;
+    --glass-burgundy: initial;
     --glass-frost: none;
     --glass-chrome-frost: none;
-    --active-tab-ink: initial;
   }
   body::before { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .masthead, .tabs, .tabs a, .book, .quote-panel, .update,
+  .masthead, .tabs, .tabs a, .book-back, .book, .quote-panel, .update,
   .library-row, .shelf-stats, .detail-section, .notice, dialog {
     transition: none;
     animation: none;
