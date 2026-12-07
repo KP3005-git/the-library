@@ -17,12 +17,46 @@
 [hidden] { display: none !important; }
 body { margin: 0; }
 h1, h2, p, dl, dd, figure, blockquote { margin: 0; }
-a:focus-visible { outline: 2px solid var(--spine); outline-offset: 4px; }
+:focus-visible { outline: 2px solid var(--spine); outline-offset: 4px; }
 
 .shell {
   max-width: 44rem;
   margin-inline: auto;
   padding: 20px clamp(16px, 5vw, 32px) 28px;
+}
+
+.skip-link {
+  position: absolute;
+  transform: translateY(calc(-100% - 28px));
+  padding: 10px 14px;
+  background: var(--page);
+  color: var(--spine);
+}
+.skip-link:focus { transform: none; }
+
+.notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  margin-bottom: 14px;
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  background: var(--page);
+  font-size: 0.86rem;
+}
+.notice p { flex: 1 1 auto; }
+.notice button {
+  min-height: 44px;
+  min-width: 44px;
+  padding-inline: 6px;
+  border: 0;
+  background: transparent;
+  color: var(--spine);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
 }
 
 .masthead {
@@ -245,7 +279,7 @@ ol.detail-list { padding-inline-start: 1.65rem; }
 .detail-list h3 { margin: 0; font: 600 1.15rem/1.3 var(--serif); }
 .detail-list blockquote { margin-top: 0; }
 .detail-line { margin-top: 6px; }
-.detail-line strong { color: var(--spine); font-size: 0.84rem; }
+.detail-line > strong:first-child { color: var(--spine); font-size: 0.84rem; }
 .entry-header {
   display: flex;
   flex-wrap: wrap;
