@@ -3,10 +3,10 @@
   --paper: #f6eee0;
   --page: #fff9ef;
   --ink: #2d211d;
-  --muted: #63524a;
+  --muted: #493a33;
   --spine: #702b3e;
   --rule: #d9c8b5;
-  --gold: #a77425;
+  --gold: #603614;
   --serif: Georgia, 'Times New Roman', serif;
   font: 100%/1.5 system-ui, sans-serif;
   color: var(--ink);
@@ -32,7 +32,7 @@ h1, h2, p, dl, dd, figure, blockquote { margin: 0; }
   background: var(--page);
   color: var(--spine);
 }
-.skip-link:focus { transform: none; }
+.skip-link:focus { transform: none; z-index: 1; }
 
 .notice {
   display: flex;
@@ -88,7 +88,6 @@ time { color: var(--muted); font-size: 0.81rem; }
   font-size: 0.88rem;
   font-weight: 650;
 }
-.tabs a[aria-current] { background: var(--spine); border-color: var(--spine); color: var(--page); }
 
 .book {
   padding: 21px clamp(16px, 5vw, 28px);
@@ -291,3 +290,99 @@ ol.detail-list { padding-inline-start: 1.65rem; }
 }
 .entry-header strong { color: var(--ink); }
 .progress-event { color: var(--muted); font-size: 0.9rem; }
+
+/* Keep the ambient light fixed as the reading surfaces scroll over it. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse at 13% 10%, #efbf83, transparent 52%),
+    radial-gradient(ellipse at 96% 37%, #dda4b2, transparent 58%),
+    radial-gradient(ellipse at 20% 79%, #f0c18e, transparent 55%),
+    linear-gradient(135deg, var(--paper), #fdf5e8 72%, #efd9bf);
+  pointer-events: none;
+}
+
+:root {
+  --glass-cream: rgba(255, 248, 235, .68);
+  --glass-amber: rgba(255, 238, 212, .67);
+  --glass-rose: rgba(128, 41, 67, .22);
+  --glass-rim: rgba(255, 253, 244, .88);
+  --glass-shadow:
+    0 6px 18px rgba(106, 48, 32, .14),
+    inset 1px 1px 0 var(--glass-rim),
+    inset -1px -1px 0 rgba(125, 67, 46, .16);
+  --glass-frost: blur(13px) saturate(115%);
+  --active-tab-ink: #421628;
+}
+
+.masthead, .tabs, .tabs a, .book, .quote-panel, .update,
+.library-row, .shelf-stats, .detail-section, .notice, dialog {
+  background-color: var(--surface-fill, var(--glass-cream, var(--surface-paper, var(--page))));
+  border-color: var(--glass-rim);
+  border-radius: 5px;
+  box-shadow: var(--glass-shadow);
+  -webkit-backdrop-filter: var(--surface-frost, var(--glass-frost));
+  backdrop-filter: var(--surface-frost, var(--glass-frost));
+}
+
+.masthead, .tabs, .update, .detail-section { --surface-paper: var(--paper); }
+.masthead, .tabs { --surface-frost: var(--glass-chrome-frost, blur(10px) saturate(115%)); }
+
+.tabs a, .quote-panel, .shelf-stats {
+  --surface-fill: var(--glass-amber, #efe3d1);
+}
+
+/* Tabs share the nav's frost while retaining their own tint and rim. */
+.tabs a { --surface-frost: none; }
+.tabs a[aria-current] {
+  --surface-fill: var(--glass-rose, var(--spine));
+  background-color: var(--surface-fill);
+  border-color: var(--glass-rim, var(--spine));
+  color: var(--active-tab-ink, var(--page));
+}
+
+.book, .library-row { border-inline-start-color: var(--spine); }
+.quote-panel { border-top-color: var(--spine); }
+
+@media (prefers-contrast: more) {
+  :root {
+    --glass-cream: rgba(255, 248, 235, .94);
+    --glass-amber: rgba(255, 238, 212, .94);
+    --glass-rose: rgba(255, 218, 224, .94);
+    --glass-rim: var(--spine);
+    --glass-shadow: 0 6px 18px rgba(106, 48, 32, .14), inset 0 0 0 1px var(--glass-rim);
+  }
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root {
+    --glass-cream: initial;
+    --glass-amber: initial;
+    --glass-rose: initial;
+    --active-tab-ink: initial;
+  }
+  body::before { display: none; }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --glass-cream: initial;
+    --glass-amber: initial;
+    --glass-rose: initial;
+    --glass-frost: none;
+    --glass-chrome-frost: none;
+    --active-tab-ink: initial;
+  }
+  body::before { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .masthead, .tabs, .tabs a, .book, .quote-panel, .update,
+  .library-row, .shelf-stats, .detail-section, .notice, dialog {
+    transition: none;
+    animation: none;
+  }
+}
